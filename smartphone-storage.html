@@ -19,26 +19,23 @@
 html{scroll-behavior:smooth}
 body{font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
-.utilbar{background:var(--navy);color:#aebdd4;font-size:.76rem}
-.utilbar .in{max-width:1120px;margin:0 auto;padding:5px 20px;display:flex;justify-content:space-between;gap:10px}
-.utilbar a{color:#aebdd4;text-decoration:none;margin-left:14px}
 header.site{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(13,21,38,.04)}
-.hwrap{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hwrap{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.logo img{width:44px;height:44px;border-radius:11px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
-.logo .lt{font-weight:900;font-size:1.42rem;letter-spacing:.02em;line-height:1.15}
-.logo .ls{display:block;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
-nav.menu a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:700;margin-left:18px}
+.logo img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+.logo .lt{font-weight:900;font-size:1.14rem;letter-spacing:.02em;line-height:1.15}
+.logo .ls{display:none;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
+nav.menu a{color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;margin-left:15px}
 nav.menu a:hover{color:var(--accent)}
 .catnav{background:#fff;border-top:1px solid var(--line)}
 .catnav .in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .catnav .in::-webkit-scrollbar{display:none}
-.catnav a{color:var(--body);text-decoration:none;font-size:.88rem;font-weight:700;padding:11px 14px;white-space:nowrap;border-bottom:3px solid transparent}
+.catnav a{color:var(--body);text-decoration:none;font-size:.84rem;font-weight:700;padding:7px 12px;white-space:nowrap;border-bottom:3px solid transparent}
 .catnav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-.hero{background:radial-gradient(720px 340px at 85% -60px,rgba(124,92,255,.45),transparent),linear-gradient(120deg,#0d1b3e,#1d3a8a 55%,#2563eb);color:#fff;padding:46px 0 42px}
+.hero{background:linear-gradient(120deg,#10234d,#1d3a8a 60%,#2563eb);color:#fff;padding:30px 0 28px}
 .hero .in{max-width:1120px;margin:0 auto;padding:0 20px}
 .hero .kicker{font-size:.74rem;letter-spacing:.22em;font-weight:700;opacity:.75;margin-bottom:10px}
-.hero h1{font-size:1.85rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
+.hero h1{font-size:1.5rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
 .hero p{margin:0;opacity:.88;font-size:.98rem;max-width:660px;line-height:1.85}
 .layout{max-width:1120px;margin:34px auto 0;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
 @media(max-width:940px){.layout{grid-template-columns:1fr}}
@@ -53,10 +50,10 @@ nav.menu a:hover{color:var(--accent)}
 .postgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:640px){.postgrid{grid-template-columns:1fr}}
 .post{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(13,21,38,.05);border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;animation:fadeUp .5s both}
-.post:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,21,38,.12)}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,21,38,.10)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.post .thumb{height:158px;display:flex;align-items:center;justify-content:center;font-size:62px;position:relative}
-.post .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 85% 0%,rgba(255,255,255,.28),transparent)}
+.post .thumb{height:172px;width:100%;object-fit:cover;display:block;background:#dfe6f2}
+
 .post .pbody{padding:20px 22px 22px;display:flex;flex-direction:column;gap:7px;flex:1}
 .meta{font-size:.76rem;color:var(--sub);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .catchip{display:inline-block;color:#fff;border-radius:6px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.04em}
@@ -79,7 +76,7 @@ nav.menu a:hover{color:var(--accent)}
 .catlist .cnt{background:#eef2ff;color:#3730a3;border-radius:999px;padding:1px 11px;font-size:.78rem;font-weight:800}
 .mini{display:flex;gap:13px;text-decoration:none;color:inherit;margin-bottom:15px}
 .mini:last-child{margin-bottom:0}
-.mini .mthumb{flex:0 0 60px;height:60px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:27px}
+.mini .mthumb{flex:0 0 60px;width:60px;height:60px;border-radius:12px;object-fit:cover;background:#dfe6f2}
 .mini .mtitle{font-size:.89rem;font-weight:700;line-height:1.55;display:block}
 .mini:hover .mtitle{color:var(--accent)}
 .mini .mdate{font-size:.74rem;color:var(--sub)}
@@ -92,8 +89,9 @@ article.body{background:#fff;border-radius:18px;padding:44px 46px;box-shadow:0 2
 article.body h1{font-size:1.72rem;line-height:1.5;margin:12px 0 12px;font-weight:900;letter-spacing:.01em}
 @media(max-width:640px){article.body h1{font-size:1.42rem}}
 .ameta{font-size:.84rem;color:var(--sub);margin-bottom:22px;display:flex;gap:16px;flex-wrap:wrap}
-.featured{height:210px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:92px;margin-bottom:30px;position:relative;overflow:hidden}
-.featured::after{content:"";position:absolute;inset:0;background:radial-gradient(340px 180px at 85% 0%,rgba(255,255,255,.30),transparent),radial-gradient(300px 200px at 8% 110%,rgba(0,0,0,.14),transparent)}
+.featured{height:320px;width:100%;object-fit:cover;border-radius:16px;margin-bottom:30px;display:block;background:#dfe6f2}
+@media(max-width:640px){.featured{height:205px}}
+
 .article-text{font-size:1.03rem;line-height:2.05;color:var(--body)}
 .article-text p{margin:0 0 20px}
 article.body h2{font-size:1.28rem;font-weight:900;margin:44px 0 16px;padding:11px 16px;background:#f2f6ff;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;line-height:1.55}
@@ -135,7 +133,6 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 </style>
 </head>
 <body>
-<div class="utilbar"><div class="in"><span>検索エンジン「SURGE」が運営するブログ</span><span><a href="/about.html">運営者情報</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></span></div></div>
 <header class="site">
 <div class="hwrap">
 <a class="logo" href="/"><img src="/icon-192.png" alt=""><span><span class="lt">SURGEブログ</span><span class="ls">SURGE BLOG</span></span></a>
@@ -149,20 +146,20 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <div class="crumbs"><a href="/">ホーム</a> ＞ <a href="/?cat=スマホ活用">スマホ活用</a> ＞ スマホの容量不足を解消する7つの方法｜写真・アプリ・…</div>
 <span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>
 <h1>スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術</h1>
-<div class="ameta"><span>📅 2026年11月30日</span><span>⏱ 読了目安 約2分</span><span>✍️ SURGEブログ編集部</span></div>
-<div class="featured" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">💾</div>
+<div class="ameta"><span>2026年11月30日</span><span>読了目安 約2分</span><span>by SURGEブログ編集部</span></div>
+<img class="featured" src="/img/smartphone-storage.jpg" alt="スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術">
 <div class="article-text">
 <p>写真を撮ろうとした瞬間に「容量が不足しています」と出て、シャッターチャンスを逃した経験はありませんか。スマホの容量不足は、原因を知って順番に片付ければ、買い替えなくてもかなり改善できます。この記事では、効果の大きい順に7つの方法を紹介します。</p>
 <nav class="toc"><h2>目次</h2><ul><li><a href="#s1">まず「何が容量を使っているか」を見る</a></li><li><a href="#s2">写真と動画はクラウドへ逃がす</a></li><li><a href="#s3">使っていないアプリは思い切って消す</a></li><li><a href="#s4">LINEやSNSのキャッシュを理解する</a></li><li><a href="#s5">ダウンロードした動画・音楽を見直す</a></li><li><a href="#s6">ブラウザとメッセージの添付ファイル</a></li><li><a href="#s7">最後の手段：初期化の前に</a></li><li><a href="#summary">まとめ</a></li></ul></nav>
 <h2 id="s1">1. まず「何が容量を使っているか」を見る</h2><p>設定画面には、アプリや写真がどれだけ容量を使っているかの一覧があります。iPhoneなら「設定 ＞ 一般 ＞ iPhoneストレージ」、Androidなら「設定 ＞ ストレージ」です。</p><p>意外なアプリが数GB使っていることも珍しくありません。原因が見えれば、やることも自然に決まります。</p><h2 id="s2">2. 写真と動画はクラウドへ逃がす</h2><p>容量の最大の犯人は、たいてい写真と動画です。GoogleフォトやiCloud写真などのクラウドに預けて、端末側は最適化した軽いデータだけを残す設定にすると、一気に空きが増えます。</p><p>クラウドに上げたあとは、端末の写真が本当にバックアップ済みかを確認してから整理するのが大事な順番です。</p><h2 id="s3">3. 使っていないアプリは思い切って消す</h2><p>「いつか使うかも」と残しているアプリが、数十個たまっている人は多いものです。最終使用日が数か月前のアプリは、今後もほぼ使いません。</p><p>iPhoneには「非使用のAppを取り除く」という、データだけ残してアプリ本体を消す機能もあります。迷ったらまずこれがおすすめです。</p><h2 id="s4">4. LINEやSNSのキャッシュを理解する</h2><p>SNSアプリは、画像や動画を「キャッシュ」として端末にため込みます。アプリによっては数GBに達することもあり、設定からキャッシュを削除できるアプリも増えています。</p><p>ただし「データ削除」と「キャッシュ削除」は別物です。大切なトーク履歴などは消えない範囲で操作しましょう。不安なときは先にバックアップを取るのが鉄則です。</p><h2 id="s5">5. ダウンロードした動画・音楽を見直す</h2><p>動画配信や音楽アプリでダウンロードした作品も、見終わったあと残りがちです。旅行前に落とした映画が数GBのまま、というのはよくある話です。</p><p>各アプリのダウンロード一覧を開いて、見終わったものから消していきましょう。</p><h2 id="s6">6. ブラウザとメッセージの添付ファイル</h2><p>ブラウザのキャッシュや、メッセージアプリで受け取った大きな動画ファイルも少しずつ効いてきます。特に動画の送り合いが多いグループチャットは要チェックです。</p><p>大事な写真や動画は、先にクラウドやパソコンへ移してから消すのが安全です。</p><h2 id="s7">7. 最後の手段：初期化の前に</h2><p>どうしても空かない場合は、バックアップを取ったうえでの初期化も選択肢です。ただしこれは最終手段で、設定やログインのやり直しに手間がかかります。</p><p>多くの場合、写真の移行とアプリ整理だけで数GB〜数十GBが空きます。まずは上の手順を上から試してみてください。</p>
-<div class="point-box"><h4>📌 効果の大きい順に試そう</h4><p>1. 写真・動画をクラウドへ<br>2. 使わないアプリを削除<br>3. ダウンロード済み動画・音楽を整理</p></div>
+<div class="point-box"><h4>効果の大きい順に試そう</h4><p>1. 写真・動画をクラウドへ<br>2. 使わないアプリを削除<br>3. ダウンロード済み動画・音楽を整理</p></div>
 <h2 id="summary">まとめ</h2>
 <p>容量不足は「写真」「アプリ」「ダウンロード」の3か所を見れば、たいてい解決します。定期的にストレージの内訳を眺める習慣をつけると、突然の容量不足に慌てずに済みます。</p>
 </div>
 <div class="authorbox"><img src="/icon-512.png" alt=""><div><div class="aname">この記事を書いた人：SURGEブログ編集部</div><p>検索エンジン「SURGE」の運営チーム。デジタルの便利ワザを、実際に試しながら分かりやすくお届けします。</p></div></div>
 <div class="prevnext"><a href="/search-operators.html"><span class="pn-label">← 前の記事</span>検索が劇的に速くなる！Google検索の便利な演算子10選…</a><a class="next" href="/password-manager-start.html"><span class="pn-label">次の記事 →</span>パスワード管理アプリの始め方｜使い回しをやめる最初の一歩…</a></div>
 </article>
-<div class="related"><h2>関連記事</h2><div class="relgrid"><a href="/photo-organize.html" class="post"><span class="thumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5);height:110px;font-size:44px;">📷</span><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月4日</span><h2 style="font-size:1rem;">スマホの写真整理術｜増え続ける写真をすっきりさせる5つの習慣</h2></span></a><a href="/smartphone-battery.html" class="post"><span class="thumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5);height:110px;font-size:44px;">🔋</span><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月9日</span><h2 style="font-size:1rem;">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ</h2></span></a></div></div>
+<div class="related"><h2>関連記事</h2><div class="relgrid"><a href="/photo-organize.html" class="post"><img class="thumb" src="/img/photo-organize.jpg" alt="" loading="lazy" style="height:118px;"><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月4日</span><h2 style="font-size:1rem;">スマホの写真整理術｜増え続ける写真をすっきりさせる5つの習慣</h2></span></a><a href="/smartphone-battery.html" class="post"><img class="thumb" src="/img/smartphone-battery.jpg" alt="" loading="lazy" style="height:118px;"><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月9日</span><h2 style="font-size:1rem;">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ</h2></span></a></div></div>
 </main>
 <aside>
 <div class="widget profile">
@@ -172,12 +169,12 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <a class="btn" href="/about.html">プロフィールを見る</a>
 </div>
 <div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/?cat=スマホ活用">スマホ活用<span class="cnt">3</span></a></li><li><a href="/?cat=セキュリティ">セキュリティ<span class="cnt">4</span></a></li><li><a href="/?cat=AI活用">AI活用<span class="cnt">1</span></a></li><li><a href="/?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/?cat=暮らし">暮らし<span class="cnt">4</span></a></li></ul></div>
-<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><span class="mthumb" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">🔍</span><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><span class="mthumb" style="background:linear-gradient(135deg,#db2777,#e11d48)">🛡️</span><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">💾</span><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><span class="mthumb" style="background:linear-gradient(135deg,#7c3aed,#9333ea)">🤖</span><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
-<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📶</span><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">🔕</span><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><span class="mthumb" style="background:linear-gradient(135deg,#d97706,#ea8a04)">☁️</span><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📱</span><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">🔋</span><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
+<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><img class="mthumb" src="/img/search-operators.jpg" alt="" loading="lazy"><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><img class="mthumb" src="/img/two-factor-auth.jpg" alt="" loading="lazy"><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><img class="mthumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><img class="mthumb" src="/img/ai-prompt-basics.jpg" alt="" loading="lazy"><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
+<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><img class="mthumb" src="/img/wifi-slow-check.jpg" alt="" loading="lazy"><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><img class="mthumb" src="/img/notification-detox.jpg" alt="" loading="lazy"><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><img class="mthumb" src="/img/cloud-storage-guide.jpg" alt="" loading="lazy"><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><img class="mthumb" src="/img/qr-code-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><img class="mthumb" src="/img/smartphone-battery.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
 <div class="widget"><h3>関連サービス</h3>
-<a class="svclink" href="https://www.surge.f5.si/">🔍 SURGE（検索エンジン）</a>
-<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">🤖 SURGE PRO（AIチャット）</a>
-<a class="svclink" href="https://ad-hub.f5.si/tools/">🧰 Ad-Hub 便利ツール集</a>
+<a class="svclink" href="https://www.surge.f5.si/">SURGE（検索エンジン）</a>
+<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO（AIチャット）</a>
+<a class="svclink" href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a>
 </div>
 </aside>
 </div>

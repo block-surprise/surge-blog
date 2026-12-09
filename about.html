@@ -19,26 +19,23 @@
 html{scroll-behavior:smooth}
 body{font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
-.utilbar{background:var(--navy);color:#aebdd4;font-size:.76rem}
-.utilbar .in{max-width:1120px;margin:0 auto;padding:5px 20px;display:flex;justify-content:space-between;gap:10px}
-.utilbar a{color:#aebdd4;text-decoration:none;margin-left:14px}
 header.site{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(13,21,38,.04)}
-.hwrap{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hwrap{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.logo img{width:44px;height:44px;border-radius:11px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
-.logo .lt{font-weight:900;font-size:1.42rem;letter-spacing:.02em;line-height:1.15}
-.logo .ls{display:block;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
-nav.menu a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:700;margin-left:18px}
+.logo img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+.logo .lt{font-weight:900;font-size:1.14rem;letter-spacing:.02em;line-height:1.15}
+.logo .ls{display:none;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
+nav.menu a{color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;margin-left:15px}
 nav.menu a:hover{color:var(--accent)}
 .catnav{background:#fff;border-top:1px solid var(--line)}
 .catnav .in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .catnav .in::-webkit-scrollbar{display:none}
-.catnav a{color:var(--body);text-decoration:none;font-size:.88rem;font-weight:700;padding:11px 14px;white-space:nowrap;border-bottom:3px solid transparent}
+.catnav a{color:var(--body);text-decoration:none;font-size:.84rem;font-weight:700;padding:7px 12px;white-space:nowrap;border-bottom:3px solid transparent}
 .catnav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-.hero{background:radial-gradient(720px 340px at 85% -60px,rgba(124,92,255,.45),transparent),linear-gradient(120deg,#0d1b3e,#1d3a8a 55%,#2563eb);color:#fff;padding:46px 0 42px}
+.hero{background:linear-gradient(120deg,#10234d,#1d3a8a 60%,#2563eb);color:#fff;padding:30px 0 28px}
 .hero .in{max-width:1120px;margin:0 auto;padding:0 20px}
 .hero .kicker{font-size:.74rem;letter-spacing:.22em;font-weight:700;opacity:.75;margin-bottom:10px}
-.hero h1{font-size:1.85rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
+.hero h1{font-size:1.5rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
 .hero p{margin:0;opacity:.88;font-size:.98rem;max-width:660px;line-height:1.85}
 .layout{max-width:1120px;margin:34px auto 0;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
 @media(max-width:940px){.layout{grid-template-columns:1fr}}
@@ -53,10 +50,10 @@ nav.menu a:hover{color:var(--accent)}
 .postgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:640px){.postgrid{grid-template-columns:1fr}}
 .post{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(13,21,38,.05);border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;animation:fadeUp .5s both}
-.post:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,21,38,.12)}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,21,38,.10)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.post .thumb{height:158px;display:flex;align-items:center;justify-content:center;font-size:62px;position:relative}
-.post .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 85% 0%,rgba(255,255,255,.28),transparent)}
+.post .thumb{height:172px;width:100%;object-fit:cover;display:block;background:#dfe6f2}
+
 .post .pbody{padding:20px 22px 22px;display:flex;flex-direction:column;gap:7px;flex:1}
 .meta{font-size:.76rem;color:var(--sub);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .catchip{display:inline-block;color:#fff;border-radius:6px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.04em}
@@ -79,7 +76,7 @@ nav.menu a:hover{color:var(--accent)}
 .catlist .cnt{background:#eef2ff;color:#3730a3;border-radius:999px;padding:1px 11px;font-size:.78rem;font-weight:800}
 .mini{display:flex;gap:13px;text-decoration:none;color:inherit;margin-bottom:15px}
 .mini:last-child{margin-bottom:0}
-.mini .mthumb{flex:0 0 60px;height:60px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:27px}
+.mini .mthumb{flex:0 0 60px;width:60px;height:60px;border-radius:12px;object-fit:cover;background:#dfe6f2}
 .mini .mtitle{font-size:.89rem;font-weight:700;line-height:1.55;display:block}
 .mini:hover .mtitle{color:var(--accent)}
 .mini .mdate{font-size:.74rem;color:var(--sub)}
@@ -92,8 +89,9 @@ article.body{background:#fff;border-radius:18px;padding:44px 46px;box-shadow:0 2
 article.body h1{font-size:1.72rem;line-height:1.5;margin:12px 0 12px;font-weight:900;letter-spacing:.01em}
 @media(max-width:640px){article.body h1{font-size:1.42rem}}
 .ameta{font-size:.84rem;color:var(--sub);margin-bottom:22px;display:flex;gap:16px;flex-wrap:wrap}
-.featured{height:210px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:92px;margin-bottom:30px;position:relative;overflow:hidden}
-.featured::after{content:"";position:absolute;inset:0;background:radial-gradient(340px 180px at 85% 0%,rgba(255,255,255,.30),transparent),radial-gradient(300px 200px at 8% 110%,rgba(0,0,0,.14),transparent)}
+.featured{height:320px;width:100%;object-fit:cover;border-radius:16px;margin-bottom:30px;display:block;background:#dfe6f2}
+@media(max-width:640px){.featured{height:205px}}
+
 .article-text{font-size:1.03rem;line-height:2.05;color:var(--body)}
 .article-text p{margin:0 0 20px}
 article.body h2{font-size:1.28rem;font-weight:900;margin:44px 0 16px;padding:11px 16px;background:#f2f6ff;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;line-height:1.55}
@@ -135,7 +133,6 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 </style>
 </head>
 <body>
-<div class="utilbar"><div class="in"><span>検索エンジン「SURGE」が運営するブログ</span><span><a href="/about.html">運営者情報</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></span></div></div>
 <header class="site">
 <div class="hwrap">
 <a class="logo" href="/"><img src="/icon-192.png" alt=""><span><span class="lt">SURGEブログ</span><span class="ls">SURGE BLOG</span></span></a>
@@ -152,6 +149,9 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <p>運営：Block Surprise<br>検索サービス「SURGE」や、便利ツール集などのWebサービスを個人で開発・運営しています。お問い合わせは<a href="/contact.html">お問い合わせページ</a>からお願いします。</p>
 <h2>記事について</h2>
 <p>記事の内容は、公開時点の情報をもとに、公式情報などで確認しながら執筆しています。サービスの設定画面や仕様は変更される場合があるため、重要な操作の前には各サービスの公式案内もあわせてご確認ください。</p>
+<h2>記事の写真について</h2>
+<p>記事の写真は、Wikimedia Commonsで公開されているフリー素材（CC0／パブリックドメイン／CCライセンス）を使用しています。各写真の出典は以下の通りです。</p>
+<p style="font-size:.85rem;">・<a href="https://commons.wikimedia.org/wiki/File%3ABusinessman_typing_on_a_laptop_%28Unsplash%29.jpg" target="_blank" rel="noopener">Businessman typing on a laptop (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ABlack_smartphone_in_hand_%28Unsplash%29.jpg" target="_blank" rel="noopener">Black smartphone in hand (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AChain_and_padlock_on_gate_on_track_to_Creeton_-_geograph.org.uk_-_6626074.jpg" target="_blank" rel="noopener">Chain and padlock on gate on track to Creeton - geograph.org.uk - 6626074.jpg</a>（CC BY-SA 2.0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ALaptop_and_coffee_on_a_desk.jpg" target="_blank" rel="noopener">Laptop and coffee on a desk.jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ABusy_people_at_a_coffee_shop_%28Unsplash%29.jpg" target="_blank" rel="noopener">Busy people at a coffee shop (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AFern_leaves_on_a_smartphone_%28Unsplash%29.jpg" target="_blank" rel="noopener">Fern leaves on a smartphone (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File:Man_on_a_smartphone_(Unsplash).jpg" target="_blank" rel="noopener">Man on a smartphone (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AAaron_Burden_2016-05-02_%28Unsplash_1EbsMYrAu-s%29.jpg" target="_blank" rel="noopener">Aaron Burden 2016-05-02 (Unsplash 1EbsMYrAu-s).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ACredit-cards.jpg" target="_blank" rel="noopener">Credit-cards.jpg</a>（CC BY-SA 2.5）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AExtreme_close-up_shot_of_the_eye_of_Cuban_news_anchor_Armando_Ramirez_Diaz.jpg" target="_blank" rel="noopener">Extreme close-up shot of the eye of Cuban news anchor Armando Ramirez Diaz.jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ABusinessman_working_and_writing_notes_in_office_%28Unsplash%29.jpg" target="_blank" rel="noopener">Businessman working and writing notes in office (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ABacklit_Laptop_Keyboard.jpg" target="_blank" rel="noopener">Backlit Laptop Keyboard.jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ADead_battery_%28Unsplash%29.jpg" target="_blank" rel="noopener">Dead battery (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AQR_codes_at_Ding_Darling_Refuge.jpg" target="_blank" rel="noopener">QR codes at Ding Darling Refuge.jpg</a>（Public domain）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ABalticServers_data_center.jpg" target="_blank" rel="noopener">BalticServers data center.jpg</a>（CC BY-SA 3.0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3ARelaxing_Breakfast_%28Unsplash%29.jpg" target="_blank" rel="noopener">Relaxing Breakfast (Unsplash).jpg</a>（CC0）<br>・<a href="https://commons.wikimedia.org/wiki/File%3AELECOM_WRC-300FEBK_WPS_WiFi_router.jpg" target="_blank" rel="noopener">ELECOM WRC-300FEBK WPS WiFi router.jpg</a>（CC0）</p>
 <h2>関連サービス</h2>
 <p>・<a href="https://www.surge.f5.si/">SURGE（検索エンジン）</a><br>・<a href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO（AIチャット）</a><br>・<a href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a></p>
 </div></main>
@@ -163,12 +163,12 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <a class="btn" href="/about.html">プロフィールを見る</a>
 </div>
 <div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/?cat=スマホ活用">スマホ活用<span class="cnt">3</span></a></li><li><a href="/?cat=セキュリティ">セキュリティ<span class="cnt">4</span></a></li><li><a href="/?cat=AI活用">AI活用<span class="cnt">1</span></a></li><li><a href="/?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/?cat=暮らし">暮らし<span class="cnt">4</span></a></li></ul></div>
-<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><span class="mthumb" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">🔍</span><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><span class="mthumb" style="background:linear-gradient(135deg,#db2777,#e11d48)">🛡️</span><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">💾</span><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><span class="mthumb" style="background:linear-gradient(135deg,#7c3aed,#9333ea)">🤖</span><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
-<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📶</span><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">🔕</span><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><span class="mthumb" style="background:linear-gradient(135deg,#d97706,#ea8a04)">☁️</span><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📱</span><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">🔋</span><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
+<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><img class="mthumb" src="/img/search-operators.jpg" alt="" loading="lazy"><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><img class="mthumb" src="/img/two-factor-auth.jpg" alt="" loading="lazy"><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><img class="mthumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><img class="mthumb" src="/img/ai-prompt-basics.jpg" alt="" loading="lazy"><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
+<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><img class="mthumb" src="/img/wifi-slow-check.jpg" alt="" loading="lazy"><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><img class="mthumb" src="/img/notification-detox.jpg" alt="" loading="lazy"><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><img class="mthumb" src="/img/cloud-storage-guide.jpg" alt="" loading="lazy"><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><img class="mthumb" src="/img/qr-code-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><img class="mthumb" src="/img/smartphone-battery.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
 <div class="widget"><h3>関連サービス</h3>
-<a class="svclink" href="https://www.surge.f5.si/">🔍 SURGE（検索エンジン）</a>
-<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">🤖 SURGE PRO（AIチャット）</a>
-<a class="svclink" href="https://ad-hub.f5.si/tools/">🧰 Ad-Hub 便利ツール集</a>
+<a class="svclink" href="https://www.surge.f5.si/">SURGE（検索エンジン）</a>
+<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO（AIチャット）</a>
+<a class="svclink" href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a>
 </div>
 </aside>
 </div>

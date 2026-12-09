@@ -19,26 +19,23 @@
 html{scroll-behavior:smooth}
 body{font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
-.utilbar{background:var(--navy);color:#aebdd4;font-size:.76rem}
-.utilbar .in{max-width:1120px;margin:0 auto;padding:5px 20px;display:flex;justify-content:space-between;gap:10px}
-.utilbar a{color:#aebdd4;text-decoration:none;margin-left:14px}
 header.site{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(13,21,38,.04)}
-.hwrap{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hwrap{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.logo img{width:44px;height:44px;border-radius:11px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
-.logo .lt{font-weight:900;font-size:1.42rem;letter-spacing:.02em;line-height:1.15}
-.logo .ls{display:block;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
-nav.menu a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:700;margin-left:18px}
+.logo img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+.logo .lt{font-weight:900;font-size:1.14rem;letter-spacing:.02em;line-height:1.15}
+.logo .ls{display:none;font-size:.68rem;color:var(--sub);font-weight:600;letter-spacing:.14em}
+nav.menu a{color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;margin-left:15px}
 nav.menu a:hover{color:var(--accent)}
 .catnav{background:#fff;border-top:1px solid var(--line)}
 .catnav .in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .catnav .in::-webkit-scrollbar{display:none}
-.catnav a{color:var(--body);text-decoration:none;font-size:.88rem;font-weight:700;padding:11px 14px;white-space:nowrap;border-bottom:3px solid transparent}
+.catnav a{color:var(--body);text-decoration:none;font-size:.84rem;font-weight:700;padding:7px 12px;white-space:nowrap;border-bottom:3px solid transparent}
 .catnav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-.hero{background:radial-gradient(720px 340px at 85% -60px,rgba(124,92,255,.45),transparent),linear-gradient(120deg,#0d1b3e,#1d3a8a 55%,#2563eb);color:#fff;padding:46px 0 42px}
+.hero{background:linear-gradient(120deg,#10234d,#1d3a8a 60%,#2563eb);color:#fff;padding:30px 0 28px}
 .hero .in{max-width:1120px;margin:0 auto;padding:0 20px}
 .hero .kicker{font-size:.74rem;letter-spacing:.22em;font-weight:700;opacity:.75;margin-bottom:10px}
-.hero h1{font-size:1.85rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
+.hero h1{font-size:1.5rem;line-height:1.45;margin:0 0 10px;font-weight:900;letter-spacing:.01em}
 .hero p{margin:0;opacity:.88;font-size:.98rem;max-width:660px;line-height:1.85}
 .layout{max-width:1120px;margin:34px auto 0;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
 @media(max-width:940px){.layout{grid-template-columns:1fr}}
@@ -53,10 +50,10 @@ nav.menu a:hover{color:var(--accent)}
 .postgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:640px){.postgrid{grid-template-columns:1fr}}
 .post{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(13,21,38,.05);border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;animation:fadeUp .5s both}
-.post:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,21,38,.12)}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,21,38,.10)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.post .thumb{height:158px;display:flex;align-items:center;justify-content:center;font-size:62px;position:relative}
-.post .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 85% 0%,rgba(255,255,255,.28),transparent)}
+.post .thumb{height:172px;width:100%;object-fit:cover;display:block;background:#dfe6f2}
+
 .post .pbody{padding:20px 22px 22px;display:flex;flex-direction:column;gap:7px;flex:1}
 .meta{font-size:.76rem;color:var(--sub);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .catchip{display:inline-block;color:#fff;border-radius:6px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.04em}
@@ -79,7 +76,7 @@ nav.menu a:hover{color:var(--accent)}
 .catlist .cnt{background:#eef2ff;color:#3730a3;border-radius:999px;padding:1px 11px;font-size:.78rem;font-weight:800}
 .mini{display:flex;gap:13px;text-decoration:none;color:inherit;margin-bottom:15px}
 .mini:last-child{margin-bottom:0}
-.mini .mthumb{flex:0 0 60px;height:60px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:27px}
+.mini .mthumb{flex:0 0 60px;width:60px;height:60px;border-radius:12px;object-fit:cover;background:#dfe6f2}
 .mini .mtitle{font-size:.89rem;font-weight:700;line-height:1.55;display:block}
 .mini:hover .mtitle{color:var(--accent)}
 .mini .mdate{font-size:.74rem;color:var(--sub)}
@@ -92,8 +89,9 @@ article.body{background:#fff;border-radius:18px;padding:44px 46px;box-shadow:0 2
 article.body h1{font-size:1.72rem;line-height:1.5;margin:12px 0 12px;font-weight:900;letter-spacing:.01em}
 @media(max-width:640px){article.body h1{font-size:1.42rem}}
 .ameta{font-size:.84rem;color:var(--sub);margin-bottom:22px;display:flex;gap:16px;flex-wrap:wrap}
-.featured{height:210px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:92px;margin-bottom:30px;position:relative;overflow:hidden}
-.featured::after{content:"";position:absolute;inset:0;background:radial-gradient(340px 180px at 85% 0%,rgba(255,255,255,.30),transparent),radial-gradient(300px 200px at 8% 110%,rgba(0,0,0,.14),transparent)}
+.featured{height:320px;width:100%;object-fit:cover;border-radius:16px;margin-bottom:30px;display:block;background:#dfe6f2}
+@media(max-width:640px){.featured{height:205px}}
+
 .article-text{font-size:1.03rem;line-height:2.05;color:var(--body)}
 .article-text p{margin:0 0 20px}
 article.body h2{font-size:1.28rem;font-weight:900;margin:44px 0 16px;padding:11px 16px;background:#f2f6ff;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;line-height:1.55}
@@ -135,7 +133,6 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 </style>
 </head>
 <body>
-<div class="utilbar"><div class="in"><span>検索エンジン「SURGE」が運営するブログ</span><span><a href="/about.html">運営者情報</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></span></div></div>
 <header class="site">
 <div class="hwrap">
 <a class="logo" href="/"><img src="/icon-192.png" alt=""><span><span class="lt">SURGEブログ</span><span class="ls">SURGE BLOG</span></span></a>
@@ -149,20 +146,20 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <div class="crumbs"><a href="/">ホーム</a> ＞ <a href="/?cat=検索術">検索術</a> ＞ 検索が劇的に速くなる！Google検索の便利な演算子…</div>
 <span class="catchip" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">検索術</span>
 <h1>検索が劇的に速くなる！Google検索の便利な演算子10選</h1>
-<div class="ameta"><span>📅 2026年11月28日</span><span>⏱ 読了目安 約3分</span><span>✍️ SURGEブログ編集部</span></div>
-<div class="featured" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">🔍</div>
+<div class="ameta"><span>2026年11月28日</span><span>読了目安 約3分</span><span>by SURGEブログ編集部</span></div>
+<img class="featured" src="/img/search-operators.jpg" alt="検索が劇的に速くなる！Google検索の便利な演算子10選">
 <div class="article-text">
 <p>調べものをしていて「思ったのと違うページばかり出てくる」と感じたことはありませんか。実はGoogle検索には、検索キーワードに少し記号を足すだけで精度が跳ね上がる「検索演算子」という仕組みがあります。この記事では、日常の調べものにすぐ使える演算子を実例つきで10個紹介します。</p>
 <nav class="toc"><h2>目次</h2><ul><li><a href="#s1">完全一致検索（&quot;&quot;）</a></li><li><a href="#s2">マイナス検索（-）</a></li><li><a href="#s3">サイト内検索（site:）</a></li><li><a href="#s4">ファイル形式で探す（filetype:）</a></li><li><a href="#s5">タイトルに含むページだけ（intitle:）</a></li><li><a href="#s6">関連サイトを探す（related:）</a></li><li><a href="#s7">期間を指定する（..と日付指定）</a></li><li><a href="#s8">定義を調べる（define:）</a></li><li><a href="#s9">電卓・単位変換として使う</a></li><li><a href="#s10">組み合わせて使うのがコツ</a></li><li><a href="#summary">まとめ</a></li></ul></nav>
 <h2 id="s1">1. 完全一致検索（&quot;&quot;）</h2><p>キーワードをダブルクォーテーションで囲むと、その言葉がそのままの形で含まれるページだけが表示されます。たとえば "エリトラ 入手方法" のように検索すると、言葉の順番まで一致するページが優先されます。</p><p>歌詞や決まり文句、エラーメッセージなど「一言一句そのまま」を探したいときに特に有効です。</p><h2 id="s2">2. マイナス検索（-）</h2><p>除外したい言葉の前に半角マイナスを付けると、その言葉を含むページを結果から外せます。例： ジャガー -車 と検索すれば、動物のジャガーだけが残ります。</p><p>同じ名前の別物が多い言葉や、通販サイトばかり出てくる場合に -通販 のように使うのも便利です。</p><h2 id="s3">3. サイト内検索（site:）</h2><p>site: の後ろにドメインを書くと、そのサイトの中だけを検索できます。例： site:youtube.com 料理 のように使います。サイト内の検索窓が使いにくいときの代わりになります。</p><p>公式サイトの中で探したいときや、特定のメディアの記事だけを集めたいときに重宝します。</p><h2 id="s4">4. ファイル形式で探す（filetype:）</h2><p>filetype:pdf のように書くと、その形式のファイルだけがヒットします。自治体の資料や製品マニュアルなど、PDFで公開されている文書を探すときに便利です。</p><p>申込書や申請書の様式を探すときは、自治体名 + filetype:pdf の組み合わせが鉄板です。</p><h2 id="s5">5. タイトルに含むページだけ（intitle:）</h2><p>intitle: の後ろの言葉が、ページのタイトルに含まれるものだけを表示します。テーマが明確な記事を探したいときに、本文の片隅で触れているだけのページを避けられます。</p><p>似た演算子に、URLに含む inurl: や、本文に必ず含む intext: もあります。</p><h2 id="s6">6. 関連サイトを探す（related:）</h2><p>related: の後ろにURLを書くと、似たジャンルのサイトを表示します。いつも見ているサイトの「似たところ」を探したいときや、競合サイトのリサーチに使えます。</p><p>新しい情報源を開拓したいときの入口として便利な演算子です。</p><h2 id="s7">7. 期間を指定する（..と日付指定）</h2><p>数字の範囲は 2020..2025 のようにドット2つで指定できます。価格帯の検索にも使えて、たとえば ノートパソコン 50000..80000 のように書けます。</p><p>さらに検索結果画面の「ツール」から期間を絞れば、古い情報と新しい情報を切り分けられます。情報の鮮度が大事な調べものでは必須の操作です。</p><h2 id="s8">8. 定義を調べる（define:）</h2><p>define: の後ろに言葉を書くと、その言葉の意味が直接表示されます。辞書的な説明をすぐ確認したいときに便利です。</p><p>読み方が分からない言葉や、専門用語の概要をつかむときにも役立ちます。</p><h2 id="s9">9. 電卓・単位変換として使う</h2><p>検索窓は計算機としても使えます。100 * 25 や 10 マイル キロメートル、100 ドル 円 のように入力すると、その場で答えが表示されます。</p><p>アプリを開く手間がないので、ちょっとした計算は検索で済ませるのが一番速いことも多いです。</p><h2 id="s10">10. 組み合わせて使うのがコツ</h2><p>演算子は組み合わせが本領です。たとえば "確定申告" site:go.jp -pdf のようにすれば、政府サイトの中から、PDF以外のページで、確定申告の完全一致を含むものだけを探せます。</p><p>最初は完全一致とマイナス検索の2つだけ覚えて、慣れてきたら少しずつ足していくのがおすすめです。</p>
-<div class="point-box"><h4>📌 覚えるのは3つでOK</h4><p>・""（完全一致）：言葉そのままを探す<br>・-（マイナス）：いらない結果を消す<br>・site:（サイト内）：場所を決めて探す</p></div>
+<div class="point-box"><h4>覚えるのは3つでOK</h4><p>・""（完全一致）：言葉そのままを探す<br>・-（マイナス）：いらない結果を消す<br>・site:（サイト内）：場所を決めて探す</p></div>
 <h2 id="summary">まとめ</h2>
 <p>検索演算子は、調べものの速度と精度を同時に上げる小さなテクニックです。まずは完全一致・マイナス・サイト内検索の3つから使い始めてみてください。検索窓そのものが身近な道具になる感覚がつかめるはずです。</p>
 </div>
 <div class="authorbox"><img src="/icon-512.png" alt=""><div><div class="aname">この記事を書いた人：SURGEブログ編集部</div><p>検索エンジン「SURGE」の運営チーム。デジタルの便利ワザを、実際に試しながら分かりやすくお届けします。</p></div></div>
 <div class="prevnext"><span></span><a class="next" href="/smartphone-storage.html"><span class="pn-label">次の記事 →</span>スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの…</a></div>
 </article>
-<div class="related"><h2>関連記事</h2><div class="relgrid"><a href="/search-privacy.html" class="post"><span class="thumb" style="background:linear-gradient(135deg,#2563eb,#4f46e5);height:110px;font-size:44px;">👀</span><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">検索術</span>2026年12月8日</span><h2 style="font-size:1rem;">検索履歴とプライバシー｜知っておきたい保存の仕組みと設定の見直し方</h2></span></a><a href="/smartphone-storage.html" class="post"><span class="thumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5);height:110px;font-size:44px;">💾</span><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年11月30日</span><h2 style="font-size:1rem;">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術</h2></span></a></div></div>
+<div class="related"><h2>関連記事</h2><div class="relgrid"><a href="/search-privacy.html" class="post"><img class="thumb" src="/img/search-privacy.jpg" alt="" loading="lazy" style="height:118px;"><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">検索術</span>2026年12月8日</span><h2 style="font-size:1rem;">検索履歴とプライバシー｜知っておきたい保存の仕組みと設定の見直し方</h2></span></a><a href="/smartphone-storage.html" class="post"><img class="thumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy" style="height:118px;"><span class="pbody"><span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年11月30日</span><h2 style="font-size:1rem;">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術</h2></span></a></div></div>
 </main>
 <aside>
 <div class="widget profile">
@@ -172,12 +169,12 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <a class="btn" href="/about.html">プロフィールを見る</a>
 </div>
 <div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/?cat=スマホ活用">スマホ活用<span class="cnt">3</span></a></li><li><a href="/?cat=セキュリティ">セキュリティ<span class="cnt">4</span></a></li><li><a href="/?cat=AI活用">AI活用<span class="cnt">1</span></a></li><li><a href="/?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/?cat=暮らし">暮らし<span class="cnt">4</span></a></li></ul></div>
-<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><span class="mthumb" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">🔍</span><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><span class="mthumb" style="background:linear-gradient(135deg,#db2777,#e11d48)">🛡️</span><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">💾</span><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><span class="mthumb" style="background:linear-gradient(135deg,#7c3aed,#9333ea)">🤖</span><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
-<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📶</span><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">🔕</span><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><span class="mthumb" style="background:linear-gradient(135deg,#d97706,#ea8a04)">☁️</span><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><span class="mthumb" style="background:linear-gradient(135deg,#16a34a,#059669)">📱</span><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><span class="mthumb" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">🔋</span><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
+<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><img class="mthumb" src="/img/search-operators.jpg" alt="" loading="lazy"><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><img class="mthumb" src="/img/two-factor-auth.jpg" alt="" loading="lazy"><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><img class="mthumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><img class="mthumb" src="/img/ai-prompt-basics.jpg" alt="" loading="lazy"><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
+<div class="widget"><h3>最新の記事</h3><a class="mini" href="/wifi-slow-check.html"><img class="mthumb" src="/img/wifi-slow-check.jpg" alt="" loading="lazy"><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/notification-detox.html"><img class="mthumb" src="/img/notification-detox.jpg" alt="" loading="lazy"><span><span class="mtitle">通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/cloud-storage-guide.html"><img class="mthumb" src="/img/cloud-storage-guide.jpg" alt="" loading="lazy"><span><span class="mtitle">クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/qr-code-tips.html"><img class="mthumb" src="/img/qr-code-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/smartphone-battery.html"><img class="mthumb" src="/img/smartphone-battery.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ…</span><span class="mdate">2026年12月9日</span></span></a></div>
 <div class="widget"><h3>関連サービス</h3>
-<a class="svclink" href="https://www.surge.f5.si/">🔍 SURGE（検索エンジン）</a>
-<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">🤖 SURGE PRO（AIチャット）</a>
-<a class="svclink" href="https://ad-hub.f5.si/tools/">🧰 Ad-Hub 便利ツール集</a>
+<a class="svclink" href="https://www.surge.f5.si/">SURGE（検索エンジン）</a>
+<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO（AIチャット）</a>
+<a class="svclink" href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a>
 </div>
 </aside>
 </div>
