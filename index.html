@@ -156,6 +156,10 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <nav class="catnav"><div class="in"><a href="/">ホーム</a><a href="/list.html?cat=検索術">検索術</a><a href="/list.html?cat=スマホ活用">スマホ活用</a><a href="/list.html?cat=セキュリティ">セキュリティ</a><a href="/list.html?cat=AI活用">AI活用</a><a href="/list.html?cat=デジタル整理">デジタル整理</a><a href="/list.html?cat=暮らし">暮らし</a></div></nav>
 </header>
 <div class="hero"><div class="in"><div class="kicker">SURGE BLOG</div><h1>検索とデジタルの「便利」を集めるブログ</h1><p>検索の演算子からスマホ整理、パスワード管理まで。「知っていると少し得する」デジタル知識を、実践形式でまとめています。</p></div></div>
+<script>
+const _c = new URLSearchParams(location.search).get('cat');
+if (_c) location.replace('/list.html?cat=' + encodeURIComponent(_c));
+</script>
 <div class="layout">
 <main>
 <div class="sec-head" style="margin-top:0;"><h2>ピックアップ</h2></div>
