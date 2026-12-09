@@ -128,6 +128,21 @@ footer.site a{color:#b9c6dc;text-decoration:none;display:block;font-size:.89rem;
 footer.site a:hover{color:#fff}
 footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 .copyright{text-align:center;font-size:.78rem;color:#7787a3;margin-top:32px}
+
+.feature-card{display:flex;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(13,21,38,.05);margin-bottom:26px}
+.feature-card img{flex:0 0 44%;width:44%;object-fit:cover;display:block}
+.feature-card .fc-body{padding:24px 26px}
+.feature-card h2{font-size:1.32rem;line-height:1.55;margin:8px 0 10px;font-weight:900}
+.feature-card p{color:#54627c;font-size:.93rem;margin:0;line-height:1.8}
+@media(max-width:640px){.feature-card{flex-direction:column}.feature-card img{width:100%;height:190px}}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:7px;margin:30px 0 16px}
+.sec-head h2{font-size:1.18rem;font-weight:900;margin:0}
+.sec-head a{font-size:.83rem;font-weight:700;text-decoration:none}
+.rowpost{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:11px;text-decoration:none;color:inherit;align-items:center}
+.rowpost img{flex:0 0 96px;width:96px;height:64px;object-fit:cover;border-radius:9px;display:block}
+.rowpost .rt{font-weight:700;font-size:.95rem;line-height:1.55;display:block}
+.rowpost .rm{font-size:.75rem;color:var(--sub)}
+.more-btn{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px;margin-top:28px;font-size:.95rem}
 #toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;border:none;background:var(--accent);color:#fff;font-size:20px;display:none;z-index:50;box-shadow:0 10px 24px rgba(37,99,235,.4);cursor:pointer}
 </style>
 </head>
@@ -135,14 +150,14 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <header class="site">
 <div class="hwrap">
 <a class="logo" href="/"><img src="/icon-192.png" alt=""><span class="lt">SURGEブログ</span></a>
-<nav class="menu"><a href="/">記事一覧</a><a href="/about.html">このサイトについて</a><a href="/contact.html">お問い合わせ</a></nav>
+<nav class="menu"><a href="/list.html">記事一覧</a><a href="/about.html">このサイトについて</a><a href="/contact.html">お問い合わせ</a></nav>
 </div>
-<nav class="catnav"><div class="in"><a href="/">ホーム</a><a href="/?cat=検索術">検索術</a><a href="/?cat=スマホ活用">スマホ活用</a><a href="/?cat=セキュリティ">セキュリティ</a><a href="/?cat=AI活用">AI活用</a><a href="/?cat=デジタル整理">デジタル整理</a><a href="/?cat=暮らし">暮らし</a></div></nav>
+<nav class="catnav"><div class="in"><a href="/">ホーム</a><a href="/list.html?cat=検索術">検索術</a><a href="/list.html?cat=スマホ活用">スマホ活用</a><a href="/list.html?cat=セキュリティ">セキュリティ</a><a href="/list.html?cat=AI活用">AI活用</a><a href="/list.html?cat=デジタル整理">デジタル整理</a><a href="/list.html?cat=暮らし">暮らし</a></div></nav>
 </header>
 <div class="layout">
 <main>
 <article class="body">
-<div class="crumbs"><a href="/">ホーム</a> ＞ <a href="/?cat=暮らし">暮らし</a> ＞ QRコードの便利な使い方と注意点｜読み取るだけじゃな…</div>
+<div class="crumbs"><a href="/">ホーム</a> ＞ <a href="/list.html?cat=暮らし">暮らし</a> ＞ QRコードの便利な使い方と注意点｜読み取るだけじゃな…</div>
 <span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>
 <h1>QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術</h1>
 <div class="ameta"><span>2026年12月9日</span><span>読了目安 約2分</span><span>by SURGEブログ編集部</span></div>
@@ -167,7 +182,7 @@ footer.site p{font-size:.88rem;margin:0;line-height:1.9}
 <p>検索エンジン「SURGE」の運営チームが、検索のコツ・スマホ活用・セキュリティなど、デジタル生活の便利ワザを実際に試しながらお届けします。</p>
 <a class="btn" href="/about.html">プロフィールを見る</a>
 </div>
-<div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/?cat=スマホ活用">スマホ活用<span class="cnt">4</span></a></li><li><a href="/?cat=セキュリティ">セキュリティ<span class="cnt">5</span></a></li><li><a href="/?cat=AI活用">AI活用<span class="cnt">2</span></a></li><li><a href="/?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/?cat=暮らし">暮らし<span class="cnt">5</span></a></li></ul></div>
+<div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/list.html?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/list.html?cat=スマホ活用">スマホ活用<span class="cnt">4</span></a></li><li><a href="/list.html?cat=セキュリティ">セキュリティ<span class="cnt">5</span></a></li><li><a href="/list.html?cat=AI活用">AI活用<span class="cnt">2</span></a></li><li><a href="/list.html?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/list.html?cat=暮らし">暮らし<span class="cnt">5</span></a></li></ul></div>
 <div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><img class="mthumb" src="/img/search-operators.jpg" alt="" loading="lazy"><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><img class="mthumb" src="/img/two-factor-auth.jpg" alt="" loading="lazy"><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><img class="mthumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><img class="mthumb" src="/img/ai-prompt-basics.jpg" alt="" loading="lazy"><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
 <div class="widget"><h3>最新の記事</h3><a class="mini" href="/ai-translation-tips.html"><img class="mthumb" src="/img/ai-translation-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">AI翻訳を使いこなすコツ｜自然で正確な訳にするための原文の工夫…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/used-smartphone-check.html"><img class="mthumb" src="/img/used-smartphone-check.jpg" alt="" loading="lazy"><span><span class="mtitle">中古スマホを買うときのチェックポイント｜失敗しない確認リスト…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/map-app-tips.html"><img class="mthumb" src="/img/map-app-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">地図アプリの便利な使い方｜オフライン地図・混雑表示・場所の共有…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/login-alerts-check.html"><img class="mthumb" src="/img/login-alerts-check.jpg" alt="" loading="lazy"><span><span class="mtitle">「不審なログインがありました」は本物？ログイン通知の確認方法と対処…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/wifi-slow-check.html"><img class="mthumb" src="/img/wifi-slow-check.jpg" alt="" loading="lazy"><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a></div>
 <div class="widget"><h3>関連サービス</h3>

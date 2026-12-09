@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3571574988222927" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-adsense-account" content="ca-pub-3571574988222927">
+<title>記事一覧 | SURGEブログ</title>
+<meta name="description" content="SURGEブログの記事一覧。検索のコツ、スマホ活用、セキュリティ、AI活用などの記事をカテゴリ別に探せます。">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="記事一覧 | SURGEブログ">
+<meta property="og:description" content="SURGEブログの記事一覧。検索のコツ、スマホ活用、セキュリティ、AI活用などの記事をカテゴリ別に探せます。">
+<meta property="og:url" content="https://surge-blog.f5.si/list.html">
+<meta property="og:site_name" content="SURGEブログ">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#141c28;--body:#2b3648;--sub:#71809a;--bg:#f6f7f9;--line:#e3e8ef;--accent:#2563eb;--accent-d:#1d4ed8;--navy:#0d1526}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+header.site{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(13,21,38,.04)}
+.hwrap{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+.logo .lt{font-weight:900;font-size:1.14rem;letter-spacing:.02em;line-height:1.15}
+nav.menu a{color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;margin-left:15px}
+nav.menu a:hover{color:var(--accent)}
+.catnav{background:#fff;border-top:1px solid var(--line)}
+.catnav .in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.catnav .in::-webkit-scrollbar{display:none}
+.catnav a{color:var(--body);text-decoration:none;font-size:.84rem;font-weight:700;padding:7px 12px;white-space:nowrap;border-bottom:3px solid transparent}
+.catnav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.hero{background:linear-gradient(120deg,#10234d,#1d3a8a 60%,#2563eb);color:#fff;padding:30px 0 28px}
+.hero .in{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero .kicker{font-size:.74rem;letter-spacing:.22em;font-weight:700;opacity:.75;margin-bottom:8px}
+.hero h1{font-size:1.5rem;line-height:1.45;margin:0 0 8px;font-weight:900;letter-spacing:.01em}
+.hero p{margin:0;opacity:.88;font-size:.95rem;max-width:660px;line-height:1.85}
+.layout{max-width:1120px;margin:34px auto 0;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
+@media(max-width:940px){.layout{grid-template-columns:1fr}}
+.controls{margin-bottom:20px}
+.search-box{width:100%;font-size:16px;padding:14px 18px;border-radius:12px;border:1px solid var(--line);background:#fff;outline:none;box-shadow:0 2px 8px rgba(13,21,38,.04)}
+.search-box:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--body);border-radius:999px;padding:6px 15px;font-size:.83rem;font-weight:700;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.count-line{font-size:.82rem;color:var(--sub);margin-top:10px}
+.postgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:640px){.postgrid{grid-template-columns:1fr}}
+.post{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(13,21,38,.05);border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;animation:fadeUp .5s both}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,21,38,.10)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.post .thumb{height:172px;width:100%;object-fit:cover;display:block;background:#dfe6f2}
+.post .pbody{padding:20px 22px 22px;display:flex;flex-direction:column;gap:7px;flex:1}
+.meta{font-size:.76rem;color:var(--sub);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.catchip{display:inline-block;color:#fff;border-radius:6px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.04em}
+.post h2{margin:0;font-size:1.13rem;line-height:1.6;font-weight:800}
+.post p{margin:0;font-size:.9rem;color:#54627c;line-height:1.75;flex:1}
+.readmore{font-size:.83rem;font-weight:800;color:var(--accent)}
+.widget{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:22px;box-shadow:0 2px 10px rgba(13,21,38,.04)}
+.widget h3{margin:0 0 16px;font-size:.95rem;font-weight:900;letter-spacing:.06em;display:flex;align-items:center;gap:9px}
+.widget h3::before{content:"";width:4px;height:18px;background:linear-gradient(180deg,#2563eb,#7c3aed);border-radius:2px}
+.profile{text-align:center}
+.profile img{width:82px;height:82px;border-radius:20px;box-shadow:0 8px 20px rgba(37,99,235,.22)}
+.profile .pname{font-weight:900;font-size:1.08rem;margin:10px 0 5px}
+.profile p{font-size:.87rem;color:#54627c;margin:0 0 12px;text-align:left;line-height:1.8}
+.profile a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;font-size:.85rem;border-radius:999px;padding:9px 22px}
+.catlist{list-style:none;margin:0;padding:0}
+.catlist li{border-bottom:1px dashed var(--line)}
+.catlist li:last-child{border-bottom:none}
+.catlist a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:var(--body);padding:9px 2px;font-size:.93rem;font-weight:600}
+.catlist a:hover{color:var(--accent)}
+.catlist .cnt{background:#eef2ff;color:#3730a3;border-radius:999px;padding:1px 11px;font-size:.78rem;font-weight:800}
+.mini{display:flex;gap:13px;text-decoration:none;color:inherit;margin-bottom:15px}
+.mini:last-child{margin-bottom:0}
+.mini .mthumb{flex:0 0 60px;width:60px;height:60px;border-radius:12px;object-fit:cover;background:#dfe6f2}
+.mini .mtitle{font-size:.89rem;font-weight:700;line-height:1.55;display:block}
+.mini:hover .mtitle{color:var(--accent)}
+.mini .mdate{font-size:.74rem;color:var(--sub)}
+.svclink{display:block;padding:7px 2px;text-decoration:none;font-size:.93rem;font-weight:600;color:var(--body)}
+.svclink:hover{color:var(--accent)}
+article.body{background:transparent;padding:6px 2px 0;box-shadow:none;border:none}
+@media(max-width:640px){article.body{padding:2px 0 0}}
+.crumbs{font-size:.8rem;color:var(--sub);margin-bottom:18px}
+.crumbs a{color:var(--sub);text-decoration:none}
+article.body h1{font-size:1.72rem;line-height:1.5;margin:12px 0 12px;font-weight:900;letter-spacing:.01em}
+@media(max-width:640px){article.body h1{font-size:1.42rem}}
+.ameta{font-size:.84rem;color:var(--sub);margin-bottom:22px;display:flex;gap:16px;flex-wrap:wrap}
+.featured{height:320px;width:100%;object-fit:cover;border-radius:16px;margin-bottom:30px;display:block;background:#dfe6f2}
+@media(max-width:640px){.featured{height:205px}}
+.article-text{font-size:1.03rem;line-height:2.05;color:var(--body)}
+.article-text p{margin:0 0 20px}
+article.body h2{font-size:1.28rem;font-weight:900;margin:44px 0 16px;padding:11px 16px;background:#f2f6ff;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;line-height:1.55}
+.point-box{background:linear-gradient(135deg,#eef4ff,#f3efff);border:1px solid #dbe4ff;border-radius:14px;padding:20px 22px;margin:26px 0}
+.point-box h4{margin:0 0 9px;color:var(--accent-d);font-size:1rem}
+.point-box p{margin:0;line-height:1.95}
+nav.toc{background:#fbfcfe;border:1.5px solid var(--line);border-radius:14px;padding:20px 24px;margin:26px 0}
+nav.toc h2{background:none;border:none;padding:0;margin:0 0 10px;font-size:1.02rem}
+nav.toc ul{margin:0;padding-left:1.35em;line-height:2}
+nav.toc a{color:var(--body);text-decoration:none;font-weight:600;font-size:.95rem}
+nav.toc a:hover{color:var(--accent)}
+.authorbox{display:flex;gap:17px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 2px;margin-top:40px;align-items:center}
+.authorbox img{width:66px;height:66px;border-radius:15px}
+.authorbox .aname{font-weight:900}
+.authorbox p{margin:3px 0 0;font-size:.87rem;color:#54627c;line-height:1.75}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.prevnext a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;text-decoration:none;color:var(--ink);font-size:.89rem;font-weight:700;line-height:1.6}
+.prevnext a:hover{border-color:var(--accent)}
+.prevnext .pn-label{display:block;font-size:.74rem;color:var(--sub);font-weight:700;margin-bottom:5px}
+.prevnext .next{text-align:right}
+.related{margin-top:30px}
+.related h2{font-size:1.08rem;font-weight:900;margin:0 0 14px;color:var(--ink)}
+.relgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.relgrid{grid-template-columns:1fr}}
+.page-body{background:transparent;padding:2px 0 0;font-size:1rem;line-height:2;color:var(--body)}
+
+.page-body h1{font-size:1.55rem;color:var(--ink);margin:0 0 16px;font-weight:900}
+.page-body h2{font-size:1.18rem;color:var(--ink);font-weight:900;margin:32px 0 12px;padding:9px 14px;background:#f2f6ff;border-left:5px solid var(--accent);border-radius:0 10px 10px 0}
+.page-body p{margin:0 0 16px}
+footer.site{background:var(--navy);color:#b9c6dc;margin-top:60px;padding:46px 0 32px}
+.fwrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+@media(max-width:720px){.fwrap{grid-template-columns:1fr}}
+footer.site h4{color:#fff;margin:0 0 12px;font-size:.98rem;letter-spacing:.05em}
+footer.site a{color:#b9c6dc;text-decoration:none;display:block;font-size:.89rem;padding:4px 0}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;margin:0;line-height:1.9}
+.copyright{text-align:center;font-size:.78rem;color:#7787a3;margin-top:32px}
+
+.feature-card{display:flex;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(13,21,38,.05);margin-bottom:26px}
+.feature-card img{flex:0 0 44%;width:44%;object-fit:cover;display:block}
+.feature-card .fc-body{padding:24px 26px}
+.feature-card h2{font-size:1.32rem;line-height:1.55;margin:8px 0 10px;font-weight:900}
+.feature-card p{color:#54627c;font-size:.93rem;margin:0;line-height:1.8}
+@media(max-width:640px){.feature-card{flex-direction:column}.feature-card img{width:100%;height:190px}}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:7px;margin:30px 0 16px}
+.sec-head h2{font-size:1.18rem;font-weight:900;margin:0}
+.sec-head a{font-size:.83rem;font-weight:700;text-decoration:none}
+.rowpost{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:11px;text-decoration:none;color:inherit;align-items:center}
+.rowpost img{flex:0 0 96px;width:96px;height:64px;object-fit:cover;border-radius:9px;display:block}
+.rowpost .rt{font-weight:700;font-size:.95rem;line-height:1.55;display:block}
+.rowpost .rm{font-size:.75rem;color:var(--sub)}
+.more-btn{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px;margin-top:28px;font-size:.95rem}
+#toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;border:none;background:var(--accent);color:#fff;font-size:20px;display:none;z-index:50;box-shadow:0 10px 24px rgba(37,99,235,.4);cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site">
+<div class="hwrap">
+<a class="logo" href="/"><img src="/icon-192.png" alt=""><span class="lt">SURGEブログ</span></a>
+<nav class="menu"><a href="/list.html">記事一覧</a><a href="/about.html">このサイトについて</a><a href="/contact.html">お問い合わせ</a></nav>
+</div>
+<nav class="catnav"><div class="in"><a href="/">ホーム</a><a href="/list.html?cat=検索術">検索術</a><a href="/list.html?cat=スマホ活用">スマホ活用</a><a href="/list.html?cat=セキュリティ">セキュリティ</a><a href="/list.html?cat=AI活用">AI活用</a><a href="/list.html?cat=デジタル整理">デジタル整理</a><a href="/list.html?cat=暮らし">暮らし</a></div></nav>
+</header>
+<div class="hero"><div class="in"><div class="kicker">ARTICLES</div><h1>記事一覧</h1><p>全21本の記事を、検索とカテゴリで探せます。</p></div></div>
+<div class="layout">
+<main>
+<div class="controls">
+<input type="search" id="blogSearch" class="search-box" placeholder="記事を検索（例：パスワード、写真、Wi-Fi）">
+<div class="chips" id="catChips"><button class="chip on" data-cat="all">すべて</button><button class="chip" data-cat="検索術">検索術</button><button class="chip" data-cat="スマホ活用">スマホ活用</button><button class="chip" data-cat="セキュリティ">セキュリティ</button><button class="chip" data-cat="AI活用">AI活用</button><button class="chip" data-cat="デジタル整理">デジタル整理</button><button class="chip" data-cat="暮らし">暮らし</button></div>
+<div class="count-line" id="blogCount"></div>
+</div>
+<div class="postgrid">
+<a href="/ai-translation-tips.html" class="post" data-cat="AI活用" style="animation-delay:0.0s">
+<img class="thumb" src="/img/ai-translation-tips.jpg" alt="AI翻訳を使いこなすコツ｜自然で正確な訳にするための原文の工夫" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#7c3aed,#9333ea)">AI活用</span>2026年12月9日 ・ 約2分</span>
+<h2>AI翻訳を使いこなすコツ｜自然で正確な訳にするための原文の工夫</h2>
+<p>翻訳アプリやAI翻訳の精度を上げるための、原文側の工夫を紹介。主語を補う、一文を短くする、専門用語の扱いなど、今日から使えるテクニックをまとめました。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/used-smartphone-check.html" class="post" data-cat="スマホ活用" style="animation-delay:0.05s">
+<img class="thumb" src="/img/used-smartphone-check.jpg" alt="中古スマホを買うときのチェックポイント｜失敗しない確認リスト" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月9日 ・ 約2分</span>
+<h2>中古スマホを買うときのチェックポイント｜失敗しない確認リスト</h2>
+<p>中古スマホ購入で後悔しないための確認ポイントをまとめました。ネットワーク利用制限、バッテリー状態、SIMロック、アクティベーションロックなど、購入前に必ず見たい項目を解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/map-app-tips.html" class="post" data-cat="暮らし" style="animation-delay:0.1s">
+<img class="thumb" src="/img/map-app-tips.jpg" alt="地図アプリの便利な使い方｜オフライン地図・混雑表示・場所の共有" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>2026年12月9日 ・ 約2分</span>
+<h2>地図アプリの便利な使い方｜オフライン地図・混雑表示・場所の共有</h2>
+<p>目的地を調べるだけではない、地図アプリの便利機能を紹介。電波のない場所で使えるオフラインダウンロード、混雑する時間帯の表示、待ち合わせに便利な現在地の共有まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/login-alerts-check.html" class="post" data-cat="セキュリティ" style="animation-delay:0.15000000000000002s">
+<img class="thumb" src="/img/login-alerts-check.jpg" alt="「不審なログインがありました」は本物？ログイン通知の確認方法と対処" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#db2777,#e11d48)">セキュリティ</span>2026年12月9日 ・ 約2分</span>
+<h2>「不審なログインがありました」は本物？ログイン通知の確認方法と対処</h2>
+<p>アカウントへのログイン通知が届いたときの、本物と偽物の見分け方と、心当たりがない場合の対処手順を解説。通知設定の見直し方までまとめました。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/wifi-slow-check.html" class="post" data-cat="暮らし" style="animation-delay:0.2s">
+<img class="thumb" src="/img/wifi-slow-check.jpg" alt="自宅のWi-Fiが遅いときに試すチェックポイント6つ" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>2026年12月9日 ・ 約2分</span>
+<h2>自宅のWi-Fiが遅いときに試すチェックポイント6つ</h2>
+<p>動画が止まる、ページが開かない。自宅Wi-Fiが遅いと感じたときに、買い替えの前に試したい確認ポイントを順番に紹介します。ルーターの置き場所や再起動、周波数帯の違いまで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/notification-detox.html" class="post" data-cat="暮らし" style="animation-delay:0.25s">
+<img class="thumb" src="/img/notification-detox.jpg" alt="通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>2026年12月9日 ・ 約2分</span>
+<h2>通知を減らすデジタルデトックス入門｜スマホに振り回されない設定術</h2>
+<p>ひっきりなしの通知に疲れた人へ。通知をアプリごとに仕分ける考え方と、集中モードの使い方、バッジを消すだけでも変わる心理的効果まで解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/cloud-storage-guide.html" class="post" data-cat="デジタル整理" style="animation-delay:0.30000000000000004s">
+<img class="thumb" src="/img/cloud-storage-guide.jpg" alt="クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え方" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#d97706,#ea8a04)">デジタル整理</span>2026年12月9日 ・ 約2分</span>
+<h2>クラウドストレージの使い分け入門｜写真・書類・バックアップで迷わない考え方</h2>
+<p>Googleドライブ、iCloud、OneDriveなど、クラウドストレージの役割の違いと使い分けの考え方を解説。無料枠を無駄なく使うコツと、置くもの・置かないものの判断基準まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/qr-code-tips.html" class="post" data-cat="暮らし" style="animation-delay:0.35000000000000003s">
+<img class="thumb" src="/img/qr-code-tips.jpg" alt="QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>2026年12月9日 ・ 約2分</span>
+<h2>QRコードの便利な使い方と注意点｜読み取るだけじゃない活用術</h2>
+<p>決済だけではないQRコードの活用法と、偽QRコードなどの注意点を解説。Wi-Fi接続の共有、自分の連絡先の渡し方、読み取れないときの対処まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/smartphone-battery.html" class="post" data-cat="スマホ活用" style="animation-delay:0.4s">
+<img class="thumb" src="/img/smartphone-battery.jpg" alt="スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月9日 ・ 約2分</span>
+<h2>スマホのバッテリーを長持ちさせる設定と習慣｜劣化を遅らせるコツ</h2>
+<p>スマホの電池の減りが早いと感じたときのチェックポイントと、バッテリーの劣化を遅らせる充電の習慣を解説。満充電・高温・急速充電との付き合い方まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/phishing-email.html" class="post" data-cat="セキュリティ" style="animation-delay:0.4s">
+<img class="thumb" src="/img/phishing-email.jpg" alt="フィッシングメールの見分け方｜本物そっくりの偽メールに騙されないチェックポイント" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#db2777,#e11d48)">セキュリティ</span>2026年12月9日 ・ 約2分</span>
+<h2>フィッシングメールの見分け方｜本物そっくりの偽メールに騙されないチェックポイント</h2>
+<p>宅配業者や銀行を装うフィッシングメールの見分け方を解説。送信元アドレスの確認、リンク先の見方、慌てさせる文面への対処など、今日からできるチェックポイントをまとめました。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/email-inbox-zero.html" class="post" data-cat="デジタル整理" style="animation-delay:0.4s">
+<img class="thumb" src="/img/email-inbox-zero.jpg" alt="受信トレイをすっきりさせるメール整理術｜未読の山をなくす考え方" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#d97706,#ea8a04)">デジタル整理</span>2026年12月9日 ・ 約2分</span>
+<h2>受信トレイをすっきりさせるメール整理術｜未読の山をなくす考え方</h2>
+<p>未読メールが何百件も溜まった受信トレイを立て直す方法を紹介。ラベルとフィルタの活用、メルマガ整理、1日2回の処理ルールなど、無理なく続く整理術です。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/search-privacy.html" class="post" data-cat="検索術" style="animation-delay:0.4s">
+<img class="thumb" src="/img/search-privacy.jpg" alt="検索履歴とプライバシー｜知っておきたい保存の仕組みと設定の見直し方" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">検索術</span>2026年12月8日 ・ 約2分</span>
+<h2>検索履歴とプライバシー｜知っておきたい保存の仕組みと設定の見直し方</h2>
+<p>検索履歴はどこに保存され、何に使われているのか。履歴の確認と削除の方法、自動削除の設定、シークレットモードの正しい理解まで、落ち着いて解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/subscription-review.html" class="post" data-cat="暮らし" style="animation-delay:0.4s">
+<img class="thumb" src="/img/subscription-review.jpg" alt="サブスクの見直し方｜使っていない契約を見つけて固定費を下げる手順" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#16a34a,#059669)">暮らし</span>2026年12月7日 ・ 約2分</span>
+<h2>サブスクの見直し方｜使っていない契約を見つけて固定費を下げる手順</h2>
+<p>動画・音楽・アプリなどのサブスクリプションを棚卸しする方法を解説。契約の洗い出し方、解約判断の基準、見直しのタイミングまで、固定費を下げる実践手順です。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/browser-bookmarks.html" class="post" data-cat="デジタル整理" style="animation-delay:0.4s">
+<img class="thumb" src="/img/browser-bookmarks.jpg" alt="ブラウザのブックマークとタブの整理術｜「あとで読む」を溜めない方法" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#d97706,#ea8a04)">デジタル整理</span>2026年12月6日 ・ 約2分</span>
+<h2>ブラウザのブックマークとタブの整理術｜「あとで読む」を溜めない方法</h2>
+<p>開きっぱなしのタブと、増え続けるブックマークを整理する方法を紹介。フォルダ分けの最小ルール、リーディングリストの活用、定期見直しのコツまで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/two-factor-auth.html" class="post" data-cat="セキュリティ" style="animation-delay:0.4s">
+<img class="thumb" src="/img/two-factor-auth.jpg" alt="二段階認証のすすめ｜アカウントを守る一番効く設定" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#db2777,#e11d48)">セキュリティ</span>2026年12月5日 ・ 約2分</span>
+<h2>二段階認証のすすめ｜アカウントを守る一番効く設定</h2>
+<p>パスワードが漏れても不正ログインを防げる「二段階認証（二要素認証）」の仕組みと設定の考え方を解説。認証アプリとSMSの違い、バックアップコードの保管まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/photo-organize.html" class="post" data-cat="スマホ活用" style="animation-delay:0.4s">
+<img class="thumb" src="/img/photo-organize.jpg" alt="スマホの写真整理術｜増え続ける写真をすっきりさせる5つの習慣" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年12月4日 ・ 約2分</span>
+<h2>スマホの写真整理術｜増え続ける写真をすっきりさせる5つの習慣</h2>
+<p>撮りっぱなしで増え続けるスマホの写真を整理する習慣を紹介。お気に入りの活用、アルバム分け、スクリーンショットの扱い、バックアップの基本まで解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/free-wifi-safety.html" class="post" data-cat="セキュリティ" style="animation-delay:0.4s">
+<img class="thumb" src="/img/free-wifi-safety.jpg" alt="フリーWi-Fiを安全に使うための注意点｜やってはいけないこと、やるべきこと" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#db2777,#e11d48)">セキュリティ</span>2026年12月3日 ・ 約2分</span>
+<h2>フリーWi-Fiを安全に使うための注意点｜やってはいけないこと、やるべきこと</h2>
+<p>カフェや駅のフリーWi-Fiを使うときに知っておきたいリスクと対策を解説。偽のWi-Fiの見分け方、避けるべき操作、VPNやテザリングの使い分けまで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/ai-prompt-basics.html" class="post" data-cat="AI活用" style="animation-delay:0.4s">
+<img class="thumb" src="/img/ai-prompt-basics.jpg" alt="AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#7c3aed,#9333ea)">AI活用</span>2026年12月2日 ・ 約2分</span>
+<h2>AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ</h2>
+<p>AIチャットに思った通りの答えを出してもらうための、頼み方のコツを5つ紹介。目的・条件・例示・段階分け・フィードバックの使い方を、具体例で解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/password-manager-start.html" class="post" data-cat="セキュリティ" style="animation-delay:0.4s">
+<img class="thumb" src="/img/password-manager-start.jpg" alt="パスワード管理アプリの始め方｜使い回しをやめる最初の一歩" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#db2777,#e11d48)">セキュリティ</span>2026年12月1日 ・ 約2分</span>
+<h2>パスワード管理アプリの始め方｜使い回しをやめる最初の一歩</h2>
+<p>パスワードの使い回しが危ない理由と、管理アプリを使い始める手順を初心者向けに解説。最初に登録すべきサービスの優先順位や、マスターパスワードの考え方まで。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/smartphone-storage.html" class="post" data-cat="スマホ活用" style="animation-delay:0.4s">
+<img class="thumb" src="/img/smartphone-storage.jpg" alt="スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#0e9594,#0ea5a5)">スマホ活用</span>2026年11月30日 ・ 約2分</span>
+<h2>スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術</h2>
+<p>「ストレージの空き容量がありません」と表示されたときの対処法を、効果の大きい順に7つ紹介。写真のクラウド移行、使わないアプリの削除、キャッシュの扱いまで解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+<a href="/search-operators.html" class="post" data-cat="検索術" style="animation-delay:0.4s">
+<img class="thumb" src="/img/search-operators.jpg" alt="検索が劇的に速くなる！Google検索の便利な演算子10選" loading="lazy">
+<span class="pbody">
+<span class="meta"><span class="catchip" style="background:linear-gradient(135deg,#2563eb,#4f46e5)">検索術</span>2026年11月28日 ・ 約3分</span>
+<h2>検索が劇的に速くなる！Google検索の便利な演算子10選</h2>
+<p>「site:」「完全一致検索」「マイナス検索」など、Google検索の演算子を使いこなすと目的のページに一気にたどり着けます。実例つきで10個の使い方を解説します。</p>
+<span class="readmore">続きを読む →</span>
+</span>
+</a>
+</div>
+</main>
+<aside>
+<div class="widget profile">
+<img src="/icon-512.png" alt="SURGEブログ">
+<div class="pname">SURGEブログ編集部</div>
+<p>検索エンジン「SURGE」の運営チームが、検索のコツ・スマホ活用・セキュリティなど、デジタル生活の便利ワザを実際に試しながらお届けします。</p>
+<a class="btn" href="/about.html">プロフィールを見る</a>
+</div>
+<div class="widget"><h3>カテゴリー</h3><ul class="catlist"><li><a href="/list.html?cat=検索術">検索術<span class="cnt">2</span></a></li><li><a href="/list.html?cat=スマホ活用">スマホ活用<span class="cnt">4</span></a></li><li><a href="/list.html?cat=セキュリティ">セキュリティ<span class="cnt">5</span></a></li><li><a href="/list.html?cat=AI活用">AI活用<span class="cnt">2</span></a></li><li><a href="/list.html?cat=デジタル整理">デジタル整理<span class="cnt">3</span></a></li><li><a href="/list.html?cat=暮らし">暮らし<span class="cnt">5</span></a></li></ul></div>
+<div class="widget"><h3>人気の記事</h3><a class="mini" href="/search-operators.html"><img class="mthumb" src="/img/search-operators.jpg" alt="" loading="lazy"><span><span class="mtitle">検索が劇的に速くなる！Google検索の便利な演算子10選…</span><span class="mdate">2026年11月28日</span></span></a><a class="mini" href="/two-factor-auth.html"><img class="mthumb" src="/img/two-factor-auth.jpg" alt="" loading="lazy"><span><span class="mtitle">二段階認証のすすめ｜アカウントを守る一番効く設定…</span><span class="mdate">2026年12月5日</span></span></a><a class="mini" href="/smartphone-storage.html"><img class="mthumb" src="/img/smartphone-storage.jpg" alt="" loading="lazy"><span><span class="mtitle">スマホの容量不足を解消する7つの方法｜写真・アプリ・キャッシュの整理術…</span><span class="mdate">2026年11月30日</span></span></a><a class="mini" href="/ai-prompt-basics.html"><img class="mthumb" src="/img/ai-prompt-basics.jpg" alt="" loading="lazy"><span><span class="mtitle">AIへの頼み方で結果が変わる！上手なプロンプトの基本5つ…</span><span class="mdate">2026年12月2日</span></span></a></div>
+<div class="widget"><h3>最新の記事</h3><a class="mini" href="/ai-translation-tips.html"><img class="mthumb" src="/img/ai-translation-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">AI翻訳を使いこなすコツ｜自然で正確な訳にするための原文の工夫…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/used-smartphone-check.html"><img class="mthumb" src="/img/used-smartphone-check.jpg" alt="" loading="lazy"><span><span class="mtitle">中古スマホを買うときのチェックポイント｜失敗しない確認リスト…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/map-app-tips.html"><img class="mthumb" src="/img/map-app-tips.jpg" alt="" loading="lazy"><span><span class="mtitle">地図アプリの便利な使い方｜オフライン地図・混雑表示・場所の共有…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/login-alerts-check.html"><img class="mthumb" src="/img/login-alerts-check.jpg" alt="" loading="lazy"><span><span class="mtitle">「不審なログインがありました」は本物？ログイン通知の確認方法と対処…</span><span class="mdate">2026年12月9日</span></span></a><a class="mini" href="/wifi-slow-check.html"><img class="mthumb" src="/img/wifi-slow-check.jpg" alt="" loading="lazy"><span><span class="mtitle">自宅のWi-Fiが遅いときに試すチェックポイント6つ…</span><span class="mdate">2026年12月9日</span></span></a></div>
+<div class="widget"><h3>関連サービス</h3>
+<a class="svclink" href="https://www.surge.f5.si/">SURGE（検索エンジン）</a>
+<a class="svclink" href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO（AIチャット）</a>
+<a class="svclink" href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a>
+</div>
+</aside>
+</div>
+<script>
+const posts=Array.from(document.querySelectorAll('.post'));
+const si=document.getElementById('blogSearch');
+const cl=document.getElementById('blogCount');
+let curCat='all';
+function applyFilter(){
+  const q=si.value.trim();let shown=0;
+  posts.forEach(p=>{const ok=curCat==='all'||p.dataset.cat===curCat;const oq=!q||p.textContent.includes(q);const v=ok&&oq;p.style.display=v?'':'none';if(v)shown++;});
+  cl.textContent='記事 '+shown+' 件 / 全 '+posts.length+' 件';
+}
+si.addEventListener('input',applyFilter);
+document.getElementById('catChips').addEventListener('click',e=>{
+  if(!e.target.classList.contains('chip'))return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));
+  e.target.classList.add('on');curCat=e.target.dataset.cat;applyFilter();
+});
+const paramCat=new URLSearchParams(location.search).get('cat');
+if(paramCat){const chip=Array.from(document.querySelectorAll('.chip')).find(c=>c.dataset.cat===paramCat);if(chip)chip.click();}
+applyFilter();
+</script>
+
+<footer class="site">
+<div class="fwrap">
+<div><h4>SURGEブログ</h4><p>検索とデジタルの「便利」を集めるブログ。検索のコツ、スマホ活用、セキュリティ、AI活用など、毎日に役立つ知識を実践形式でまとめています。</p></div>
+<div><h4>サイト情報</h4><a href="/about.html">このサイトについて</a><a href="/contact.html">お問い合わせ</a><a href="/privacy.html">プライバシーポリシー</a><a href="/sitemap.xml">サイトマップ</a></div>
+<div><h4>運営サービス</h4><a href="https://www.surge.f5.si/">SURGE</a><a href="https://surge.ad-hub.f5.si/ai/pro.html">SURGE PRO</a><a href="https://ad-hub.f5.si/tools/">Ad-Hub 便利ツール集</a></div>
+</div>
+<div class="copyright">&copy; 2026 SURGEブログ（Block Surprise）</div>
+</footer>
+<button id="toTop" aria-label="上に戻る">↑</button>
+<script>
+const tb=document.getElementById('toTop');
+window.addEventListener('scroll',()=>{tb.style.display=window.scrollY>500?'block':'none';},{passive:true});
+tb.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
