@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://surge-blog.f5.si/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
 <url><loc>https://surge-blog.f5.si/list.html</loc><lastmod>2026-12-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://surge-blog.f5.si/sitemap.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 <url><loc>https://surge-blog.f5.si/about.html</loc><lastmod>2026-12-09</lastmod><priority>0.5</priority></url>
 <url><loc>https://surge-blog.f5.si/privacy.html</loc><lastmod>2026-12-09</lastmod><priority>0.5</priority></url>
 <url><loc>https://surge-blog.f5.si/contact.html</loc><lastmod>2026-12-09</lastmod><priority>0.5</priority></url>
