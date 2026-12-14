@@ -2,48 +2,59 @@
 <html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>クラフターズノート2</title>
 <meta name="description" content="マイクラ統合版の攻略記事サイト。ものづくりの記録をまとめる記事サイト。">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f4f6f4;color:#23272f;-webkit-font-smoothing:antialiased}
-.topbar{background:#1d2b1f;color:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f6f7f4;color:#23272f;-webkit-font-smoothing:antialiased}
+.topbar{background:#16241a;color:#fff;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
 .logo{font-weight:800;letter-spacing:.06em;font-size:18px;color:#fff;text-decoration:none}.logo span{color:#9fd3a8}
-.topbar nav a{color:#cfe3d2;text-decoration:none;font-size:13px;font-weight:700;margin-left:16px}
-.hero{background:linear-gradient(135deg,#1d2b1f,#3f7d4e);color:#fff;padding:38px 24px}
+.topbar nav a{color:#cfe3d2;text-decoration:none;font-size:13px;font-weight:700;margin-left:18px}
+.hero{background:linear-gradient(135deg,#16241a,#3f7d4e 70%,#5a9e6a);color:#fff;padding:52px 24px 46px}
 .hero .in{max-width:980px;margin:0 auto}
-.hero h1{margin:0;font-size:clamp(26px,6vw,38px);letter-spacing:.03em}
-.hero p{color:#d7e8da;line-height:1.9;margin:10px 0 0}
-.wrap{max-width:980px;margin:0 auto;padding:28px 18px 80px;display:grid;grid-template-columns:1fr 280px;gap:24px}
+.hero .eyebrow{letter-spacing:.32em;font-size:11px;font-weight:800;color:#bfe3c6}
+.hero h1{margin:14px 0 10px;font-size:clamp(28px,6.5vw,42px);letter-spacing:.03em}
+.hero p{color:#d7e8da;line-height:1.95;margin:0;max-width:560px}
+.wrap{max-width:980px;margin:0 auto;padding:30px 18px 84px;display:grid;grid-template-columns:1fr 282px;gap:26px;align-items:start}
 @media(max-width:760px){.wrap{grid-template-columns:1fr}}
-.post{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(29,43,31,.07);margin-bottom:20px}
+h2.sec{font-size:13px;letter-spacing:.28em;color:#7c8a7e;margin:4px 0 18px}
+.post{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(22,36,26,.08);margin-bottom:22px;transition:transform .15s}
 .post img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
-.post .body{padding:22px 24px}
-.meta{color:#3f7d4e;font-size:12px;font-weight:800}
-.post h2{margin:8px 0;font-size:20px;line-height:1.55}
+.post .body{padding:23px 25px 25px}
+.meta{color:#3f7d4e;font-size:12px;font-weight:800;letter-spacing:.06em}
+.post h2{margin:9px 0;font-size:20px;line-height:1.55}
 .post h2 a{color:inherit;text-decoration:none}
-.post p{color:#5f6572;line-height:1.9;margin:0 0 16px;font-size:14.5px}
-.read{display:inline-block;background:#1d2b1f;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:10px 18px;border-radius:999px}
-.side .box{background:#fff;border-radius:18px;padding:20px;margin-bottom:18px;box-shadow:0 6px 22px rgba(29,43,31,.07)}
-.side h3{margin:0 0 12px;font-size:14px;letter-spacing:.12em;color:#1d2b1f}
-.side a{display:block;color:#3c4048;text-decoration:none;padding:9px 0;border-bottom:1px solid #eef1ee;font-size:14px;line-height:1.6}
+.post p{color:#5f6572;line-height:1.9;margin:0 0 17px;font-size:14.5px}
+.read{display:inline-block;background:#16241a;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:11px 19px;border-radius:999px}
+.side .box{background:#fff;border-radius:20px;padding:21px;margin-bottom:18px;box-shadow:0 8px 26px rgba(22,36,26,.08)}
+.side h3{margin:0 0 12px;font-size:13px;letter-spacing:.16em;color:#16241a}
+.side a{display:block;color:#3c4048;text-decoration:none;padding:9px 0;border-bottom:1px solid #eef1ee;font-size:14px;line-height:1.65}
 .side a:last-child{border-bottom:none}
 .chip{display:inline-block;background:#e8f2e9;color:#2c5c39;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:700;margin:0 6px 8px 0}
-article{background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 6px 22px rgba(29,43,31,.07);line-height:1.95}
-article h1{font-size:clamp(22px,5.5vw,30px);line-height:1.55;margin:10px 0 16px}
-article img.hero{width:100%;border-radius:14px;margin:8px 0 20px;display:block}
-article h2{font-size:20px;margin:38px 0 12px;border-left:5px solid #3f7d4e;padding-left:12px}
-.box2{background:#f2f7f2;border-radius:14px;padding:18px 20px;margin:18px 0}
-footer{background:#1d2b1f;color:#b9c9ba;text-align:center;padding:26px;font-size:13px}</style></head><body>
+article{line-height:2;color:#2a2e37;font-size:16px}
+article h1{font-size:clamp(23px,5.8vw,32px);line-height:1.55;margin:10px 0 14px}
+article img.hero{width:100%;border-radius:18px;margin:10px 0 24px;display:block;padding:0}
+article h2{font-size:20px;margin:42px 0 12px;border-left:5px solid #3f7d4e;padding-left:13px;line-height:1.5}
+.toc{background:#fff;border-radius:18px;padding:20px 24px;margin:22px 0;box-shadow:0 8px 26px rgba(22,36,26,.07)}
+.toc b{letter-spacing:.14em;font-size:13px;color:#16241a}.toc ol{margin:10px 0 0;padding-left:20px;color:#3c4048;line-height:2}
+.box2{background:#eef5ee;border-radius:16px;padding:19px 21px;margin:20px 0}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}
+.pager a{background:#fff;border-radius:16px;padding:17px 19px;text-decoration:none;color:inherit;box-shadow:0 8px 26px rgba(22,36,26,.07);font-size:14px;line-height:1.65}
+.pager small{display:block;color:#3f7d4e;font-weight:800;font-size:11px;letter-spacing:.14em;margin-bottom:6px}
+footer{background:#16241a;color:#b9c9ba;text-align:center;padding:28px;font-size:13px}</style></head><body>
 <div class="topbar"><a class="logo" href="index.html">クラフターズノート<span>2</span></a>
-<nav><a href="index.html">トップ</a><a href="009.html">最新記事</a></nav></div>
-<div class="hero"><div class="in"><h1>クラフターズノート2</h1><p>マイクラ統合版の攻略と、ものづくりの記録をまとめる記事サイト。</p></div></div>
-<div class="wrap"><main>
-<article class="post" style="padding:0"><img src="009.jpg" alt="">
+<nav><a href="index.html">トップ</a><a href="011.html">最新記事</a></nav></div>
+<div class="hero"><div class="in"><div class="eyebrow">MINECRAFT NOTES</div>
+<h1>クラフターズノート2</h1><p>マイクラ統合版の攻略と、ものづくりの記録をまとめる記事サイト。拠点づくりからネザー・エンド攻略まで、実際に試しながら分かりやすくお届けします。</p></div></div>
+<div class="wrap"><main><h2 class="sec">LATEST POSTS</h2><article class="post"><img src="011.jpg" alt="">
+<div class="body"><div class="meta">2026年12月14日・ネザー攻略・統合版対応</div>
+<h2><a href="011.html">マイクラ統合版：ネザー要塞の探し方とブレイズ攻略！ブレイズロッドを集めるコツ</a></h2><p>ネザー要塞の見つけ方から、ブレイズとの戦い方、ブレイズロッドを効率よく集めるコツまで解説します。</p>
+<a class="read" href="011.html">続きを読む</a></div></article><article class="post"><img src="010.jpg" alt="">
+<div class="body"><div class="meta">2026年12月14日・村づくり・統合版対応</div>
+<h2><a href="010.html">マイクラ統合版：村人交易所の作り方！エメラルドを効率よく集める交易のコツ</a></h2><p>村人を集めて交易所を作る手順と、エメラルドを効率よく集める交易のコツ、値引きの仕組みまで解説します。</p>
+<a class="read" href="010.html">続きを読む</a></div></article><article class="post"><img src="009.jpg" alt="">
 <div class="body"><div class="meta">2026年12月14日・拠点づくり・統合版対応</div>
-<h2><a href="009.html">マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</a></h2>
-<p>増え続けるアイテムを自動で仕分ける倉庫の作り方を、仕組みから手順、詰まり対策まで解説します。</p>
-<a class="read" href="009.html">続きを読む</a></div></article>
-</main><aside class="side">
+<h2><a href="009.html">マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</a></h2><p>増え続けるアイテムを自動で仕分ける倉庫の作り方を、仕組みから手順、詰まり対策まで解説します。</p>
+<a class="read" href="009.html">続きを読む</a></div></article></main><aside class="side">
 <div class="box"><h3>このブログについて</h3><p style="margin:0;color:#5f6572;line-height:1.9;font-size:14px">マイクラ統合版の攻略と、ものづくりの記録をまとめる記事サイトです。</p></div>
-<div class="box"><h3>カテゴリ</h3><span class="chip">拠点づくり</span><span class="chip">エンド攻略</span><span class="chip">統合版対応</span></div>
-<div class="box"><h3>最新の記事</h3><a href="009.html">自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</a></div>
+<div class="box"><h3>カテゴリ</h3><span class="chip">拠点づくり</span><span class="chip">村づくり</span><span class="chip">ネザー攻略</span><span class="chip">統合版対応</span></div>
+<div class="box"><h3>最新の記事</h3><a href="011.html">マイクラ統合版：ネザー要塞の探し方とブレイズ攻略！ブレイズロッドを集めるコツ</a><a href="010.html">マイクラ統合版：村人交易所の作り方！エメラルドを効率よく集める交易のコツ</a><a href="009.html">マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</a></div>
 </aside></div>
 <footer>クラフターズノート2</footer>
 </body></html>
