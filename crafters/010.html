@@ -2,44 +2,46 @@
 <html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>マイクラ統合版：村人交易所の作り方！エメラルドを効率よく集める交易のコツ | クラフターズノート2</title>
 <meta name="description" content="村人を集めて交易所を作る手順と、エメラルドを効率よく集める交易のコツ、値引きの仕組みまで解説します。">
-<style>body{font-family:"Noto Sans JP",-apple-system,"Hiragino Sans",sans-serif;background:#f9f9f9;color:#333;margin:0;padding:0}
-header{background:#2a4d69;color:#fff;padding:1.5rem 1rem}
-.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;max-width:1200px;margin:0 auto;gap:1rem}
-.site-title h1{margin:0;font-size:2rem}.site-title h1 a{color:inherit;text-decoration:none}
-.site-title p{margin:.3rem 0 0;font-size:1rem;opacity:.8}
-.search-box input[type=search]{padding:.6rem 1rem;font-size:1rem;border:none;border-radius:4px;width:240px;max-width:80vw}
-.container{display:flex;flex-wrap:wrap;max-width:1200px;margin:2rem auto;padding:0 1rem;gap:2rem;align-items:flex-start}
+<style>body{font-family:"Noto Sans JP",-apple-system,"Hiragino Sans",sans-serif;background:#fbfaf7;color:#2b2b2b;margin:0;padding:0}
+header{background:#fff;border-bottom:3px solid #e8873a;padding:1.4rem 1rem}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;max-width:1100px;margin:0 auto;gap:1rem}
+.site-title h1{margin:0;font-size:1.9rem;letter-spacing:.02em}.site-title h1 a{color:#2b2b2b;text-decoration:none}
+.site-title h1 span{color:#e8873a}
+.site-title p{margin:.3rem 0 0;font-size:.95rem;color:#777}
+.search-box input[type=search]{padding:.6rem 1rem;font-size:1rem;border:1.5px solid #ddd;border-radius:999px;width:240px;max-width:80vw;outline:none}
+.container{display:flex;flex-wrap:wrap;max-width:1100px;margin:2rem auto;padding:0 1rem;gap:2rem;align-items:flex-start}
 main{flex:1 1 600px;min-width:0}
-main h2{font-size:1.5rem;margin-bottom:1rem;color:#2a4d69}
+main h2{font-size:1.4rem;margin:0 0 1.2rem;color:#2b2b2b;border-left:6px solid #e8873a;padding-left:.7rem}
 aside{flex:0 0 280px}
-aside h2{font-size:1.1rem;margin-bottom:1rem;color:#2a4d69}
-.side-box{background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.06);padding:1rem;margin-bottom:1.5rem}
-.side-box a{display:block;color:#2a4d69;text-decoration:none;padding:.45rem 0;font-size:.95rem;line-height:1.6}
-.post-list{display:flex;flex-direction:column;gap:2rem}
-.post-item{display:flex;gap:1.5rem;background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.06);padding:1rem;align-items:flex-start}
-.post-thumb img{width:160px;height:100px;object-fit:cover;border-radius:6px;display:block}
+aside h2{font-size:1.05rem;margin:0 0 .9rem;color:#2b2b2b;border-left:5px solid #e8873a;padding-left:.6rem}
+.side-box{background:#fff;border:1px solid #eee5da;border-radius:14px;padding:1.1rem;margin-bottom:1.5rem}
+.side-box a{display:block;color:#b45f16;text-decoration:none;padding:.45rem 0;font-size:.95rem;line-height:1.65}
+.side-box a:hover{text-decoration:underline}
+.post-list{display:flex;flex-direction:column;gap:1.6rem}
+.post-item{display:flex;gap:1.4rem;background:#fff;border:1px solid #eee5da;border-radius:14px;padding:1.1rem;align-items:flex-start}
+.post-thumb img{width:168px;height:106px;object-fit:cover;border-radius:10px;display:block}
 .post-content{flex:1;min-width:0}
-.post-meta{font-size:.85rem;color:#888;margin-bottom:.3rem}
-.post-title{margin:0;font-size:1.2rem;line-height:1.5}
-.post-title a{color:#2a4d69;text-decoration:none}
-.post-title a:hover{text-decoration:underline}
-.post-desc{font-size:.95rem;color:#555;margin-top:.5rem;line-height:1.8}
-article{background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.06);padding:2rem;line-height:1.95;font-size:1rem}
-article h1{font-size:1.7rem;line-height:1.55;color:#2a4d69;margin:.4rem 0 1rem}
-article img.hero{width:100%;border-radius:8px;margin:0 0 1.5rem;display:block}
-article h2{font-size:1.35rem;color:#2a4d69;border-bottom:2px solid #2a4d69;padding-bottom:.4rem;margin:2.4rem 0 1rem}
+.post-meta{font-size:.82rem;color:#999;margin-bottom:.35rem;font-weight:700}
+.post-title{margin:0;font-size:1.18rem;line-height:1.55}
+.post-title a{color:#2b2b2b;text-decoration:none}
+.post-title a:hover{color:#b45f16;text-decoration:underline}
+.post-desc{font-size:.94rem;color:#555;margin-top:.5rem;line-height:1.85}
+article{background:#fff;border:1px solid #eee5da;border-radius:14px;padding:2rem;line-height:1.98;font-size:1rem}
+article h1{font-size:1.65rem;line-height:1.55;margin:.4rem 0 1rem}
+article img.hero{width:100%;border-radius:12px;margin:0 0 1.5rem;display:block}
+article h2{font-size:1.3rem;border-left:6px solid #e8873a;padding-left:.7rem;margin:2.4rem 0 1rem}
 article p{margin:0 0 1.1rem}
 article li{margin-bottom:.5rem}
-.toc{background:#f4f7fa;border-radius:8px;padding:1rem 1.4rem;margin:1.4rem 0}
-.toc b{color:#2a4d69}.toc ol{margin:.5rem 0 0;padding-left:1.4rem;line-height:2}
-.box2{background:#f4f7fa;border-left:4px solid #2a4d69;border-radius:6px;padding:1rem 1.2rem;margin:1.2rem 0}
+.toc{background:#fdf4ea;border-radius:12px;padding:1rem 1.4rem;margin:1.4rem 0}
+.toc b{color:#b45f16}.toc ol{margin:.5rem 0 0;padding-left:1.4rem;line-height:2}
+.box2{background:#fdf4ea;border-left:4px solid #e8873a;border-radius:8px;padding:1rem 1.2rem;margin:1.2rem 0}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
-.pager a{background:#f4f7fa;border-radius:8px;padding:1rem;text-decoration:none;color:#2a4d69;font-size:.92rem;line-height:1.65}
-.pager small{display:block;color:#888;font-weight:700;margin-bottom:.3rem}
-footer{text-align:center;padding:2rem;font-size:.85rem;color:#666;background:#f0f0f0;margin-top:3rem}
+.pager a{background:#fdf4ea;border-radius:12px;padding:1rem;text-decoration:none;color:#b45f16;font-size:.92rem;line-height:1.65}
+.pager small{display:block;color:#999;font-weight:700;margin-bottom:.3rem}
+footer{text-align:center;padding:2rem;font-size:.85rem;color:#888;background:#f3efe9;margin-top:3rem}
 @media(max-width:768px){.header-inner{flex-direction:column;align-items:flex-start}.container{flex-direction:column}aside{flex:1 1 auto;width:100%}.post-item{flex-direction:column}.post-thumb img{width:100%;height:auto;aspect-ratio:16/9}article{padding:1.3rem}}</style></head><body>
 <header><div class="header-inner">
-<div class="site-title"><h1><a href="index.html">クラフターズノート2</a></h1>
+<div class="site-title"><h1><a href="index.html">クラフターズノート<span>2</span></a></h1>
 <p>ものづくりの記録をまとめる記事サイト</p></div>
 <div class="search-box"><input type="search" placeholder="記事を検索..." oninput="filterPosts(this.value)"></div>
 </div></header>
