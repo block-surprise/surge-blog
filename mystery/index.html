@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SURGE MYSTERY - 謎解き・推理</title>
+<meta name="description" content="毎日新しい謎、推理問題、暗号解読、ストーリー型ミステリー。難易度別チャレンジと友達への共有も。">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#0f1117;color:#eef0f6}
+header{padding:20px 22px;display:flex;align-items:center;gap:14px}
+.logo{font-weight:800;letter-spacing:.08em;font-size:19px;background:linear-gradient(90deg,#8ab4f8,#c58af9,#f28b82);-webkit-background-clip:text;background-clip:text;color:transparent}
+.streak{margin-left:auto;color:#9aa0ab;font-size:13px;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:6px 20px 80px}
+h1{font-size:29px;margin:14px 0 8px}.sub{color:#9aa0ab;line-height:1.8}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}
+.tabs button{border:1px solid #2a2f3d;background:#171b26;color:#eef0f6;border-radius:999px;padding:10px 17px;font-weight:700;cursor:pointer}
+.tabs button.on{background:#eef0f6;color:#0f1117}
+.card{background:#171b26;border:1px solid #2a2f3d;border-radius:20px;padding:24px;margin-bottom:16px}
+.badge{display:inline-block;font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px;background:#232838;color:#c58af9;margin-bottom:12px}
+.card h2{margin:0 0 12px;font-size:20px;line-height:1.55}
+.card p{color:#c6cbd8;line-height:1.95;margin:0 0 14px}
+.choices{display:grid;gap:10px}
+.choices button{text-align:left;border:1px solid #2a2f3d;background:#0f1117;color:#eef0f6;border-radius:14px;padding:15px 17px;font-size:15px;cursor:pointer}
+.choices button.correct{border-color:#22c55e;background:#12271a}
+.choices button.wrong{border-color:#e5484d;background:#2a1416}
+input[type=text]{width:100%;padding:15px 17px;border:1px solid #2a2f3d;border-radius:14px;background:#0f1117;color:#eef0f6;font-size:16px;outline:none}
+.go{margin-top:12px;width:100%;padding:15px;border:none;border-radius:14px;background:#eef0f6;color:#0f1117;font-weight:800;cursor:pointer}
+.hint,.share{margin-top:12px;width:100%;padding:13px;border:1px solid #2a2f3d;border-radius:14px;background:none;color:#9aa0ab;font-weight:700;cursor:pointer}
+.result{margin-top:16px;line-height:1.85;display:none}
+</style></head><body>
+<header><span class="logo">SURGE MYSTERY</span><span class="streak" id="streak"></span></header>
+<main>
+<h1>今日の謎を、解き明かせ。</h1>
+<p class="sub">毎日新しい謎、推理問題、暗号解読、ストーリー型ミステリー。難易度を選んで挑戦し、友達に共有して競い合えます。</p>
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+</main>
+<script>
+const PUZZLES=[
+ {cat:'今日の謎',diff:'★☆☆',q:'朝は4本足、昼は2本足、夜は3本足。これは何？',choices:['人間','犬','影','時計'],a:0,exp:'赤ちゃんはハイハイ（4本）、大人は2本、老人は杖をついて3本。有名なスフィンクスの謎です。',hint:'一生を1日にたとえています。'},
+ {cat:'推理',diff:'★★☆',q:'密室で宝石が消えた。窓は内側から鍵がかかり、ドアの下には隙間。床には水たまり。犯人の手口は？',choices:['氷の鍵を使った','壁を壊した','合鍵を持っていた','宝石は最初からなかった'],a:0,exp:'氷で作った鍵で外から施錠し、溶けて水たまりになりました。',hint:'水たまりが最大の手がかりです。'},
+ {cat:'暗号',diff:'★★☆',q:'暗号「BQQMF」を1文字ずつ前にずらすと何になる？',choices:['APPLE','BANANA','ORANGE','PEACH'],a:0,exp:'B→A、Q→P、Q→P、M→L、F→E で APPLE です。',hint:'アルファベットを1つ戻します。'},
+ {cat:'推理',diff:'★★★',q:'A・B・Cのうち1人だけ本当のことを言う。A「Bが犯人だ」B「Cが犯人だ」C「私は犯人じゃない」。犯人は？',choices:['A','B','C','分からない'],a:0,exp:'犯人がAなら、Aの発言は嘘、Bの発言も嘘、Cの発言は本当で条件に合います。',hint:'1人ずつ犯人だと仮定して確かめます。'},
+ {cat:'暗号',diff:'★☆☆',q:'「たぬき」暗号。「たかたなかたし」は何？（「た」を抜く）',choices:['かなし','たかな','かたし','なかし'],a:0,exp:'「た」を全部抜くと「かなし」になります。',hint:'文字を抜くだけです。'},
+ {cat:'ストーリー',diff:'★★☆',q:'【第1話】深夜の図書館。司書が消え、本棚に1冊だけ逆さまの本。背表紙には「3・1・4」。次に調べるべきは？',choices:['3番目の棚の1段目、4冊目','時計の3時14分','本を全部読む','警察を呼ぶ'],a:0,exp:'数字は棚・段・冊数の場所を示していました。そこに司書のメモが。',hint:'数字は場所の指定です。'},
+ {cat:'ストーリー',diff:'★★★',q:'【第2話】メモには「鏡の中の私に聞け」。洗面所の鏡には曇りで文字。息を吹きかけると浮かんだ言葉は？',choices:['地下','屋上','出口','秘密'],a:0,exp:'曇った鏡に書かれた「地下」。司書は地下書庫に閉じ込められていました。',hint:'図書館で人が隠れられる場所は？'},
+ {cat:'今日の謎',diff:'★★☆',q:'買った人は使わず、使う人は知らず、知る人は欲しがらない。これは何？',choices:['棺桶','プレゼント','薬','鍵'],a:0,exp:'棺桶は買う人が使わず、使う人は知りません。',hint:'少し怖い答えです。'}
+];
+let cat='すべて';
+const solved=JSON.parse(localStorage.getItem('mystery_solved')||'[]');
+function renderTabs(){const cats=['すべて',...new Set(PUZZLES.map(p=>p.cat))];
+document.getElementById('tabs').innerHTML=cats.map(c=>'<button class="'+(c===cat?'on':'')+'" onclick="cat=\''+c+'\';render()">'+c+'</button>').join('');
+document.getElementById('streak').textContent='解いた謎 '+solved.length+' / '+PUZZLES.length;}
+function render(){renderTabs();
+document.getElementById('list').innerHTML=PUZZLES.map((p,i)=>({p,i})).filter(x=>cat==='すべて'||x.p.cat===cat).map(({p,i})=>
+ '<div class="card"><span class="badge">'+p.cat+'　難易度 '+p.diff+(solved.includes(i)?'　✓ クリア':'')+'</span><h2>'+p.q+'</h2><div class="choices">'+
+ p.choices.map((c,j)=>'<button onclick="answer('+i+','+j+',this)">'+c+'</button>').join('')+
+ '</div><button class="hint" onclick="this.nextElementSibling.style.display=\'block\'">ヒントを見る</button><div class="result">💡 '+p.hint+'</div>'+
+ '<div class="result" id="res'+i+'"></div><button class="share" onclick="share('+i+')">友達に共有する</button></div>').join('');}
+function answer(i,j,btn){const p=PUZZLES[i];const res=document.getElementById('res'+i);res.style.display='block';
+if(j===p.a){btn.classList.add('correct');res.innerHTML='🎉 正解！ '+p.exp;
+ if(!solved.includes(i)){solved.push(i);localStorage.setItem('mystery_solved',JSON.stringify(solved));renderTabs();}}
+else{btn.classList.add('wrong');res.textContent='残念、もう一度考えてみて。';}}
+function share(i){const p=PUZZLES[i];const text='【SURGE MYSTERY】'+p.q+'\n'+location.href;
+if(navigator.share)navigator.share({title:'SURGE MYSTERY',text:text});
+else{navigator.clipboard.writeText(text);alert('問題をコピーしました。友達に送ってね。');}}
+render();
+</script></body></html>
