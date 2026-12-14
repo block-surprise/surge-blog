@@ -2,42 +2,44 @@
 <html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化 | クラフターズノート2</title>
 <meta name="description" content="増え続けるアイテムを自動で仕分ける倉庫の作り方を、仕組みから手順、詰まり対策まで解説します。">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f6f7f4;color:#23272f;-webkit-font-smoothing:antialiased}
-.topbar{background:#16241a;color:#fff;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
-.logo{font-weight:800;letter-spacing:.06em;font-size:18px;color:#fff;text-decoration:none}.logo span{color:#9fd3a8}
-.topbar nav a{color:#cfe3d2;text-decoration:none;font-size:13px;font-weight:700;margin-left:18px}
-.hero{background:linear-gradient(135deg,#16241a,#3f7d4e 70%,#5a9e6a);color:#fff;padding:52px 24px 46px}
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f7f7f8;color:#1c1e24;-webkit-font-smoothing:antialiased}
+.topbar{background:#fff;border-bottom:1px solid #e8e8ec;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.logo{font-weight:800;letter-spacing:.05em;font-size:17px;color:#1c1e24;text-decoration:none}.logo span{color:#7b5cd6}
+.topbar nav a{color:#5f6572;text-decoration:none;font-size:13px;font-weight:700;margin-left:18px}
+.hero{background:#fff;border-bottom:1px solid #e8e8ec;padding:44px 24px 38px}
 .hero .in{max-width:980px;margin:0 auto}
-.hero .eyebrow{letter-spacing:.32em;font-size:11px;font-weight:800;color:#bfe3c6}
-.hero h1{margin:14px 0 10px;font-size:clamp(28px,6.5vw,42px);letter-spacing:.03em}
-.hero p{color:#d7e8da;line-height:1.95;margin:0;max-width:560px}
-.wrap{max-width:980px;margin:0 auto;padding:30px 18px 84px;display:grid;grid-template-columns:1fr 282px;gap:26px;align-items:start}
+.hero .eyebrow{letter-spacing:.32em;font-size:11px;font-weight:800;color:#9aa0ab}
+.hero h1{margin:13px 0 10px;font-size:clamp(27px,6vw,40px);letter-spacing:.02em}
+.hero p{color:#5f6572;line-height:1.95;margin:0;max-width:560px}
+.wrap{max-width:980px;margin:0 auto;padding:30px 18px 84px;display:grid;grid-template-columns:minmax(0,1fr) 282px;gap:30px;align-items:start}
 @media(max-width:760px){.wrap{grid-template-columns:1fr}}
-h2.sec{font-size:13px;letter-spacing:.28em;color:#7c8a7e;margin:4px 0 18px}
-.post{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(22,36,26,.08);margin-bottom:22px;transition:transform .15s}
+h2.sec{font-size:12px;letter-spacing:.28em;color:#9aa0ab;margin:2px 0 18px}
+.post{background:#fff;border:1px solid #e8e8ec;border-radius:20px;overflow:hidden;margin-bottom:22px}
 .post img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
 .post .body{padding:23px 25px 25px}
-.meta{color:#3f7d4e;font-size:12px;font-weight:800;letter-spacing:.06em}
+.meta{color:#7b5cd6;font-size:12px;font-weight:800;letter-spacing:.05em}
 .post h2{margin:9px 0;font-size:20px;line-height:1.55}
 .post h2 a{color:inherit;text-decoration:none}
 .post p{color:#5f6572;line-height:1.9;margin:0 0 17px;font-size:14.5px}
-.read{display:inline-block;background:#16241a;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:11px 19px;border-radius:999px}
-.side .box{background:#fff;border-radius:20px;padding:21px;margin-bottom:18px;box-shadow:0 8px 26px rgba(22,36,26,.08)}
-.side h3{margin:0 0 12px;font-size:13px;letter-spacing:.16em;color:#16241a}
-.side a{display:block;color:#3c4048;text-decoration:none;padding:9px 0;border-bottom:1px solid #eef1ee;font-size:14px;line-height:1.65}
+.read{display:inline-block;background:#1c1e24;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:11px 19px;border-radius:999px}
+.side .box{background:#fff;border:1px solid #e8e8ec;border-radius:20px;padding:21px;margin-bottom:18px}
+.side h3{margin:0 0 12px;font-size:12px;letter-spacing:.18em;color:#1c1e24}
+.side a{display:block;color:#3c4048;text-decoration:none;padding:9px 0;border-bottom:1px solid #f0f0f3;font-size:14px;line-height:1.65}
 .side a:last-child{border-bottom:none}
-.chip{display:inline-block;background:#e8f2e9;color:#2c5c39;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:700;margin:0 6px 8px 0}
-article{line-height:2.05;letter-spacing:.01em;color:#2a2e37;font-size:16px}
+.chip{display:inline-block;background:#f0eefb;color:#5b439e;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:700;margin:0 6px 8px 0}
+article{line-height:2.05;letter-spacing:.01em;color:#262a33;font-size:16.5px;max-width:680px}
 article h1{font-size:clamp(23px,5.8vw,32px);line-height:1.55;margin:10px 0 14px}
-article img.hero{width:100%;border-radius:18px;margin:10px 0 24px;display:block;padding:0}
-article h2{font-size:21px;margin:46px 0 14px;background:#f2f7f2;border-radius:10px;padding:10px 14px;border-left:5px solid #3f7d4e;padding-left:13px;line-height:1.5}
-.toc{background:#fff;border-radius:18px;padding:20px 24px;margin:22px 0;box-shadow:0 8px 26px rgba(22,36,26,.07)}
-.toc b{letter-spacing:.14em;font-size:13px;color:#16241a}.toc ol{margin:10px 0 0;padding-left:20px;color:#3c4048;line-height:2}
-.box2{background:#eef5ee;border-radius:16px;padding:19px 21px;margin:20px 0}
-.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}
-.pager a{background:#fff;border-radius:16px;padding:17px 19px;text-decoration:none;color:inherit;box-shadow:0 8px 26px rgba(22,36,26,.07);font-size:14px;line-height:1.65}
-.pager small{display:block;color:#3f7d4e;font-weight:800;font-size:11px;letter-spacing:.14em;margin-bottom:6px}
-footer{background:#16241a;color:#b9c9ba;text-align:center;padding:28px;font-size:13px}article p{margin:0 0 18px}article li{margin-bottom:8px}article ul{padding-left:24px}</style></head><body>
+article img.hero{width:100%;border-radius:18px;margin:10px 0 26px;display:block;padding:0;border:none}
+article h2{font-size:20px;margin:48px 0 14px;padding:0 0 10px;border-bottom:2px solid #1c1e24;line-height:1.5}
+article p{margin:0 0 19px}
+article li{margin-bottom:9px}article ul,article ol{padding-left:24px;margin:0 0 19px}
+.toc{background:#fff;border:1px solid #e8e8ec;border-radius:18px;padding:20px 24px;margin:24px 0}
+.toc b{letter-spacing:.14em;font-size:13px}.toc ol{margin:10px 0 0;color:#3c4048;line-height:2}
+.box2{background:#f4f3fb;border-radius:16px;padding:19px 21px;margin:20px 0}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:46px}
+.pager a{background:#fff;border:1px solid #e8e8ec;border-radius:16px;padding:17px 19px;text-decoration:none;color:inherit;font-size:14px;line-height:1.65}
+.pager small{display:block;color:#7b5cd6;font-weight:800;font-size:11px;letter-spacing:.14em;margin-bottom:6px}
+footer{border-top:1px solid #e8e8ec;color:#9aa0ab;text-align:center;padding:28px;font-size:13px;background:#fff}</style></head><body>
 <div class="topbar"><a class="logo" href="index.html">クラフターズノート<span>2</span></a>
 <nav><a href="index.html">トップ</a><a href="011.html">最新記事</a></nav></div>
 <div class="wrap"><main><article><div class="meta">2026年12月14日・拠点づくり・統合版対応</div><h1>マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</h1><img class="hero" src="009.jpg" alt="">
