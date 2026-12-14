@@ -42,6 +42,7 @@ function shops(q){return [
  {name:'ヨドバシカメラ',note:'ポイント10%還元',url:'https://www.yodobashi.com/?word='+encodeURIComponent(q)},
  {name:'メルカリ',note:'中古で安く',url:'https://jp.mercari.com/search?keyword='+encodeURIComponent(q)}
 ];}
+const SLUGS={"ワイヤレスイヤホン": "wireless-earbuds", "ロボット掃除機": "robot-vacuum", "洗濯洗剤 詰め替え": "laundry-detergent", "ティッシュペーパー まとめ買い": "tissue", "ミネラルウォーター 500ml 24本": "water-500", "プロテイン ホエイ": "protein"};
 const PRODUCTS=[
  {cat:'家電',name:'ワイヤレスイヤホン',note:'通勤・通学の定番。ノイズキャンセリング付きが人気です。'},
  {cat:'家電',name:'ロボット掃除機',note:'毎日の掃除を自動化。水拭き対応モデルも増えています。'},
