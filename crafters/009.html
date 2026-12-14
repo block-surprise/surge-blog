@@ -2,29 +2,38 @@
 <html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>マイクラ統合版：自動仕分け倉庫の作り方！ | クラフターズノート2</title>
 <meta name="description" content="マイクラ統合版の自動仕分け倉庫の作り方を解説。ホッパー、コンパレーター、レッドストーントーチを使った仕分け装置の仕組みと手順、詰まり対策まで。">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#fbfbfd;color:#111318;-webkit-font-smoothing:antialiased}
-header{padding:24px 26px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-weight:800;letter-spacing:.14em;font-size:15px;text-decoration:none;color:#111318}
-.logo span{background:linear-gradient(90deg,#3f7d4e,#7b5cd6);-webkit-background-clip:text;background-clip:text;color:transparent}
-main{max-width:740px;margin:0 auto;padding:30px 26px 90px}
-.eyebrow{letter-spacing:.3em;font-size:12px;font-weight:700;color:#9aa0ab}
-h1{font-size:clamp(30px,7.5vw,46px);line-height:1.35;margin:16px 0 18px}
-h1 em{font-style:normal;background:linear-gradient(90deg,#3f7d4e,#7b5cd6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:#5f6572;line-height:2}
-a.post{display:block;background:#fff;border:1px solid #eceef3;border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 12px 34px rgba(17,19,24,.05);margin-top:30px}
-a.post img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
-a.post .body{padding:24px 26px}
-.meta{color:#3f7d4e;font-size:12px;font-weight:800;letter-spacing:.1em}
-a.post h2{margin:10px 0 8px;font-size:19px;line-height:1.55}
-a.post p{margin:0;color:#707684;line-height:1.85;font-size:14.5px}
-article{line-height:1.95;color:#2a2e37}
-article h1{font-size:clamp(24px,6vw,34px)}
-article img.hero{width:100%;border-radius:22px;margin:22px 0;display:block}
-article h2{font-size:20px;margin:40px 0 12px;letter-spacing:.02em}
-.box{background:#f2f7f2;border-radius:18px;padding:20px 22px;margin:20px 0}
-footer{margin-top:70px;color:#b4b9c4;font-size:12px;letter-spacing:.14em}</style></head><body>
-<header><a class="logo" href="index.html">クラフターズノート<span>2</span></a></header>
-<main><article>
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f4f6f4;color:#23272f;-webkit-font-smoothing:antialiased}
+.topbar{background:#1d2b1f;color:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;letter-spacing:.06em;font-size:18px;color:#fff;text-decoration:none}.logo span{color:#9fd3a8}
+.topbar nav a{color:#cfe3d2;text-decoration:none;font-size:13px;font-weight:700;margin-left:16px}
+.hero{background:linear-gradient(135deg,#1d2b1f,#3f7d4e);color:#fff;padding:38px 24px}
+.hero .in{max-width:980px;margin:0 auto}
+.hero h1{margin:0;font-size:clamp(26px,6vw,38px);letter-spacing:.03em}
+.hero p{color:#d7e8da;line-height:1.9;margin:10px 0 0}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 80px;display:grid;grid-template-columns:1fr 280px;gap:24px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}}
+.post{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(29,43,31,.07);margin-bottom:20px}
+.post img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.post .body{padding:22px 24px}
+.meta{color:#3f7d4e;font-size:12px;font-weight:800}
+.post h2{margin:8px 0;font-size:20px;line-height:1.55}
+.post h2 a{color:inherit;text-decoration:none}
+.post p{color:#5f6572;line-height:1.9;margin:0 0 16px;font-size:14.5px}
+.read{display:inline-block;background:#1d2b1f;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:10px 18px;border-radius:999px}
+.side .box{background:#fff;border-radius:18px;padding:20px;margin-bottom:18px;box-shadow:0 6px 22px rgba(29,43,31,.07)}
+.side h3{margin:0 0 12px;font-size:14px;letter-spacing:.12em;color:#1d2b1f}
+.side a{display:block;color:#3c4048;text-decoration:none;padding:9px 0;border-bottom:1px solid #eef1ee;font-size:14px;line-height:1.6}
+.side a:last-child{border-bottom:none}
+.chip{display:inline-block;background:#e8f2e9;color:#2c5c39;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:700;margin:0 6px 8px 0}
+article{background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 6px 22px rgba(29,43,31,.07);line-height:1.95}
+article h1{font-size:clamp(22px,5.5vw,30px);line-height:1.55;margin:10px 0 16px}
+article img.hero{width:100%;border-radius:14px;margin:8px 0 20px;display:block}
+article h2{font-size:20px;margin:38px 0 12px;border-left:5px solid #3f7d4e;padding-left:12px}
+.box2{background:#f2f7f2;border-radius:14px;padding:18px 20px;margin:18px 0}
+footer{background:#1d2b1f;color:#b9c9ba;text-align:center;padding:26px;font-size:13px}</style></head><body>
+<div class="topbar"><a class="logo" href="index.html">クラフターズノート<span>2</span></a>
+<nav><a href="index.html">トップ</a><a href="009.html">最新記事</a></nav></div>
+<div class="wrap"><main><article>
 <div class="meta">2026年12月14日・拠点づくり・統合版対応</div>
 <h1>マイクラ統合版：自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</h1><img class="hero" src="009.jpg" alt="">
 <p>拠点が育つほど増えていくのがアイテムの整理だ。掘ってきた鉱石、集めた木材、ドロップ品。チェストに放り込んだままにしておくと、必要なときに見つからなくなる。そこで役立つのが、アイテムを自動で仕分けてくれる「自動仕分け倉庫」だ。</p>
@@ -32,7 +41,7 @@ footer{margin-top:70px;color:#b4b9c4;font-size:12px;letter-spacing:.14em}</style
 
 <h2>1. 自動仕分けの仕組み</h2>
 <p>仕分け装置の心臓部は、仕分け用ホッパーの中に入れる「見本アイテム」だ。ホッパーの5つのスロットのうち、最初の1枠に仕分けたいアイテムを入れておくことで、そのアイテムだけが下のチェストへ吸い込まれるようになる。</p>
-<div class="box"><b>仕組みの要点</b>
+<div class="box2"><b>仕組みの要点</b>
 <ul>
 <li>仕分けホッパーには、見本アイテム1個と、ダミーアイテムを合計で信号強度が変わる境界まで入れる</li>
 <li>コンパレーターがホッパーの中身の量を信号に変える</li>
@@ -67,4 +76,10 @@ footer{margin-top:70px;color:#b4b9c4;font-size:12px;letter-spacing:.14em}</style
 
 <h2>5. まとめ</h2>
 <p>自動仕分け倉庫は、最初こそレッドストーンの調整に手間取るが、一度仕組みを覚えれば横に増やしていくだけだ。まずはよく使う数種類から作り始め、拠点の成長に合わせて拡張していこう。アイテム整理の時間が減る分、建築や探索に時間を使えるようになる。</p>
-</article><footer>クラフターズノート2</footer></main></body></html>
+</article></main><aside class="side">
+<div class="box"><h3>このブログについて</h3><p style="margin:0;color:#5f6572;line-height:1.9;font-size:14px">マイクラ統合版の攻略と、ものづくりの記録をまとめる記事サイトです。</p></div>
+<div class="box"><h3>カテゴリ</h3><span class="chip">拠点づくり</span><span class="chip">エンド攻略</span><span class="chip">統合版対応</span></div>
+<div class="box"><h3>最新の記事</h3><a href="009.html">自動仕分け倉庫の作り方！ホッパーとコンパレーターでアイテム整理を自動化</a></div>
+</aside></div>
+<footer>クラフターズノート2</footer>
+</body></html>
