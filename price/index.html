@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SURGE PRICE - 価格比較</title>
+<meta name="description" content="商品の価格をAmazon・楽天市場・Yahoo!ショッピングなどで比較。おすすめ商品も紹介します。">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#f7f8fa;color:#1a1d24}
+header{background:#fff;border-bottom:1px solid #e3e8f2;padding:16px 20px;display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:10}
+.logo{font-weight:800;letter-spacing:.05em;font-size:19px;background:linear-gradient(90deg,#4285f4,#7b5cd6,#d65c8a);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.search{flex:1;display:flex;gap:8px}
+.search input{flex:1;min-width:0;padding:12px 16px;border:1.5px solid #dfe5ef;border-radius:12px;font-size:16px;outline:none}
+.search button{background:#1a1d24;color:#fff;border:none;border-radius:12px;padding:0 20px;font-weight:700;cursor:pointer}
+main{max-width:880px;margin:0 auto;padding:22px 18px 70px}
+h2{font-size:19px;margin:30px 0 14px}
+.cats{display:flex;gap:8px;flex-wrap:wrap}
+.cats button{border:1px solid #dfe5ef;background:#fff;border-radius:999px;padding:9px 16px;font-weight:600;cursor:pointer}
+.cats button.on{background:#1a1d24;color:#fff}
+.item{background:#fff;border:1px solid #e3e8f2;border-radius:18px;padding:20px;margin-bottom:14px}
+.item h3{margin:0 0 6px;font-size:17px}
+.item .note{color:#707684;font-size:13.5px;line-height:1.7;margin-bottom:14px}
+.shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.shop{border:1px solid #e3e8f2;border-radius:14px;padding:13px 15px;text-decoration:none;color:inherit}
+.shop b{display:block;font-size:14px}.shop span{color:#707684;font-size:12px}
+.pr{color:#707684;font-size:12px;margin-top:26px;line-height:1.8}
+</style></head><body>
+<header><span class="logo">SURGE PRICE</span>
+<div class="search"><input id="q" placeholder="商品名で検索"><button onclick="doSearch()">検索</button></div></header>
+<main>
+<div class="cats" id="cats"></div>
+<h2>おすすめ商品</h2>
+<div id="items"></div>
+<p class="pr">#PR Amazon・楽天市場・Yahoo!ショッピングへのリンクはアフィリエイトリンクです。価格・在庫・送料は変わることがあるため、購入前に各ショップの表示をご確認ください。</p>
+</main>
+<script>
+const AMAZON_TAG='yurufuwa02-22';
+const RAKUTEN_ID='59d791a1.cd449464.59d791a2.d2fcfff4';
+const YAHOO_ID='AynFH2sAAMtuE-a9zyhc_FLCryP7yXMpNXzJFxWM1neSyHlxR7iciRJbIwAir9YX5xRq-wLKgBTmvOGBrweUr1DDnsmlW4-P0QDNHHHsX0M6OCXEngFbsGovh7d3sYrtDMURgYwBKeQD73IeuCbg3WfVUouUO6oZhYAnfHQbyCJ97rVvMen1zsVHo54';
+function shops(q){return [
+ {name:'Amazon',note:'品ぞろえと配送の速さ',url:'https://www.amazon.co.jp/s?k='+encodeURIComponent(q)+'&tag='+AMAZON_TAG},
+ {name:'楽天市場',note:'ポイント還元とクーポン',url:'https://hb.afl.rakuten.co.jp/ichiba/'+RAKUTEN_ID+'/?pc='+encodeURIComponent('https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(q)+'/')},
+ {name:'Yahoo!ショッピング',note:'PayPayポイント還元',url:'https://affiliate.shopping.yahoo.co.jp/shp-entry?viewUrl='+encodeURIComponent('https://shopping.yahoo.co.jp/search?p='+encodeURIComponent(q))+'&affiliateLinkId='+YAHOO_ID},
+ {name:'価格.com',note:'最安値チェック',url:'https://kakaku.com/search_results/'+encodeURIComponent(q)+'/'},
+ {name:'ヨドバシカメラ',note:'ポイント10%還元',url:'https://www.yodobashi.com/?word='+encodeURIComponent(q)},
+ {name:'メルカリ',note:'中古で安く',url:'https://jp.mercari.com/search?keyword='+encodeURIComponent(q)}
+];}
+const PRODUCTS=[
+ {cat:'家電',name:'ワイヤレスイヤホン',note:'通勤・通学の定番。ノイズキャンセリング付きが人気です。'},
+ {cat:'家電',name:'ロボット掃除機',note:'毎日の掃除を自動化。水拭き対応モデルも増えています。'},
+ {cat:'日用品',name:'洗濯洗剤 詰め替え',note:'消耗品はまとめ買いとポイント還元で差が出ます。'},
+ {cat:'日用品',name:'ティッシュペーパー まとめ買い',note:'かさばる日用品は送料無料ラインの確認が大事です。'},
+ {cat:'食品・飲料',name:'ミネラルウォーター 500ml 24本',note:'重い飲料は配送が便利。定期便の割引も比較を。'},
+ {cat:'食品・飲料',name:'プロテイン ホエイ',note:'味と溶けやすさで選ぶ人が多いジャンルです。'}
+];
+let cat='すべて';
+function renderCats(){const cats=['すべて',...new Set(PRODUCTS.map(p=>p.cat))];
+document.getElementById('cats').innerHTML=cats.map(c=>'<button class="'+(c===cat?'on':'')+'" onclick="cat=\''+c+'\';render()">'+c+'</button>').join('');}
+function render(){renderCats();
+document.getElementById('items').innerHTML=PRODUCTS.filter(p=>cat==='すべて'||p.cat===cat).map(p=>
+ '<div class="item"><h3>'+p.name+'</h3><div class="note">'+p.note+'</div><div class="shops">'+
+ shops(p.name).map(s=>'<a class="shop" href="'+s.url+'" target="_blank" rel="noopener"><b>'+s.name+'</b><span>'+s.note+'</span></a>').join('')+
+ '</div></div>').join('');}
+function doSearch(){const q=document.getElementById('q').value.trim();if(!q)return;
+document.getElementById('items').innerHTML='<div class="item"><h3>'+q+'</h3><div class="note">各ショップの検索結果で価格を比べてください。</div><div class="shops">'+
+ shops(q).map(s=>'<a class="shop" href="'+s.url+'" target="_blank" rel="noopener"><b>'+s.name+'</b><span>'+s.note+'</span></a>').join('')+'</div></div>';}
+render();
+</script></body></html>
