@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SURGE CHECK - Webサイト健康診断</title>
+<meta name="description" content="URLを入力するだけで表示速度・スマホ対応・SEO項目をチェックできる無料診断ツール。">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans",sans-serif;background:#fff;color:#1a1d24}
+header{padding:20px 22px}.logo{font-weight:800;letter-spacing:.05em;font-size:20px;background:linear-gradient(90deg,#4285f4,#7b5cd6,#d65c8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+main{max-width:720px;margin:0 auto;padding:10px 22px 70px}
+h1{font-size:30px;margin:16px 0 8px}.sub{color:#707684;line-height:1.8}
+.form{display:flex;gap:10px;margin-top:26px}
+.form input{flex:1;min-width:0;padding:15px 18px;border:1.5px solid #dfe5ef;border-radius:14px;font-size:16px;outline:none}
+.form button{background:#1a1d24;color:#fff;border:none;border-radius:14px;padding:0 24px;font-weight:700;cursor:pointer}
+#result{margin-top:30px;display:none}
+.score{font-size:56px;font-weight:800;text-align:center}
+.score small{font-size:16px;color:#707684}
+.row{display:flex;align-items:center;gap:12px;padding:15px 4px;border-bottom:1px solid #eef0f4}
+.row .st{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff}
+.ok{background:#22c55e}.warn{background:#f59e0b}.ng{background:#e5484d}
+.row b{display:block}.row span{color:#707684;font-size:13px}
+</style></head><body>
+<header><span class="logo">SURGE CHECK</span></header>
+<main>
+<h1>Webサイトの健康診断。</h1>
+<p class="sub">URLを入力すると、表示速度・スマホ対応・基本的なSEO項目をチェックします。</p>
+<div class="form"><input id="url" placeholder="https://example.com" inputmode="url"><button onclick="check()">診断する</button></div>
+<div id="result"><div class="score"><span id="score">-</span><small> / 100</small></div><div id="rows"></div></div>
+</main>
+<script>
+async function check(){
+ let url=document.getElementById('url').value.trim();
+ if(!url)return; if(!/^https?:\/\//.test(url))url='https://'+url;
+ const result=document.getElementById('result'),rows=document.getElementById('rows');
+ result.style.display='block';rows.innerHTML='<div class="row">診断中…</div>';
+ const items=[];let html='',ms=0;
+ try{const t0=performance.now();
+  const res=await fetch('https://api.allorigins.win/raw?url='+encodeURIComponent(url));
+  html=await res.text();ms=Math.round(performance.now()-t0);
+ }catch(e){}
+ const doc=new DOMParser().parseFromString(html,'text/html');
+ const title=doc.querySelector('title')?.textContent.trim()||'';
+ const desc=doc.querySelector('meta[name="description"]')?.content||'';
+ const viewport=doc.querySelector('meta[name="viewport"]');
+ const h1=doc.querySelectorAll('h1').length;
+ const imgs=[...doc.querySelectorAll('img')];
+ const altOk=imgs.filter(i=>i.alt).length;
+ const https=url.startsWith('https://');
+ items.push({ok:ms>0&&ms<3000,warn:ms>=3000&&ms<6000,label:'表示速度',note:ms?('取得に約'+(ms/1000).toFixed(1)+'秒'):'取得できませんでした'});
+ items.push({ok:!!viewport,label:'スマホ対応（viewport）',note:viewport?'設定されています':'viewportがありません'});
+ items.push({ok:title.length>=10&&title.length<=60,warn:title.length>0,label:'タイトル',note:title?title.length+'文字':'タイトルがありません'});
+ items.push({ok:desc.length>=50,warn:desc.length>0,label:'メタディスクリプション',note:desc?desc.length+'文字':'設定されていません'});
+ items.push({ok:h1===1,warn:h1>1,label:'見出し（h1）',note:h1+'個'});
+ items.push({ok:imgs.length===0||altOk===imgs.length,warn:altOk>0,label:'画像の代替テキスト',note:imgs.length?altOk+' / '+imgs.length+'枚に設定':'画像なし'});
+ items.push({ok:https,label:'HTTPS',note:https?'暗号化されています':'HTTPSではありません'});
+ let score=0;items.forEach(i=>score+=i.ok?100/items.length:(i.warn?50/items.length:0));
+ document.getElementById('score').textContent=Math.round(score);
+ rows.innerHTML=items.map(i=>'<div class="row"><span class="st '+(i.ok?'ok':(i.warn?'warn':'ng'))+'">'+(i.ok?'✓':(i.warn?'!':'×'))+'</span><div><b>'+i.label+'</b><span>'+i.note+'</span></div></div>').join('');
+}
+</script></body></html>
